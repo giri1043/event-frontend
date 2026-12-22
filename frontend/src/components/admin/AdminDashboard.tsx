@@ -290,16 +290,16 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
   });
 
   return (
-    <div className="min-h-screen bg-[#f7f4ee] text-[#2c241c] selection:bg-[#c49a45]/20 selection:text-[#5a421b]">
+    <div className="min-h-screen bg-[#f4f6f3] text-[#162019] selection:bg-[#23533f]/15 selection:text-[#23533f]">
       {/* Top Navbar */}
-      <header className="bg-[#fffdfa] border-b border-[#ded0be] sticky top-0 z-40 px-4 sm:px-8 py-3.5 shadow-xs">
+      <header className="bg-[#fbfcfa] border-b border-[#d5dfd3] sticky top-0 z-40 px-4 sm:px-8 py-3.5 shadow-xs">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-start">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-[#8e6c31] text-white flex items-center justify-center font-serif font-bold text-base shadow-xs">
+              <div className="w-8 h-8 rounded-lg bg-[#23533f] text-white flex items-center justify-center font-serif font-bold text-base shadow-xs">
                 ✦
               </div>
-              <span className="font-serif text-lg font-semibold tracking-wide text-[#2b221a]">
+              <span className="font-serif text-xl font-semibold tracking-wide text-[#162019]">
                 Event Atelier
               </span>
             </div>
@@ -310,7 +310,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                 <select
                   value={currentEventId}
                   onChange={(e) => setCurrentEventId(e.target.value)}
-                  className="pl-3 pr-8 py-1.5 rounded-xl bg-[#f5ede2] border border-[#d8cbb8] text-xs font-medium text-[#4a3928] focus:outline-hidden focus:ring-1 focus:ring-[#8e6c31] cursor-pointer appearance-none"
+                  className="pl-3 pr-8 py-1.5 rounded-xl bg-[#edf1eb] border border-[#c2d0bf] text-xs font-medium text-[#2a3b2e] focus:outline-hidden focus:ring-1 focus:ring-[#23533f] cursor-pointer appearance-none"
                 >
                   {events.map((ev) => (
                     <option key={ev.id} value={ev.id}>
@@ -318,7 +318,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                     </option>
                   ))}
                 </select>
-                <ChevronDown className="w-3.5 h-3.5 text-[#735e49] absolute right-2.5 top-2.5 pointer-events-none" />
+                <ChevronDown className="w-3.5 h-3.5 text-[#5c6e61] absolute right-2.5 top-2.5 pointer-events-none" />
               </div>
             )}
           </div>
@@ -330,7 +330,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                 setEventToEdit(null);
                 setIsEventModalOpen(true);
               }}
-              className="py-1.5 px-3 rounded-xl bg-[#8e6c31] hover:bg-[#785924] text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-2xs transition-colors cursor-pointer"
+              className="py-1.5 px-3 rounded-xl bg-[#23533f] hover:bg-[#1a4030] text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-2xs transition-colors cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>New Event</span>
@@ -341,27 +341,27 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                 href={`/${currentEvent.slug}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="py-1.5 px-3 rounded-xl bg-[#f2ebd9] hover:bg-[#e6dcc6] text-[#544331] text-xs font-medium tracking-wide flex items-center gap-1.5 transition-colors border border-[#d9ccb6]"
+                className="py-1.5 px-3 rounded-xl bg-[#e3ede6] hover:bg-[#d5e5da] text-[#1c2e22] text-xs font-medium tracking-wide flex items-center gap-1.5 transition-colors border border-[#c3d6c8]"
               >
                 <span>Preview Invite</span>
-                <ExternalLink className="w-3 h-3 text-[#8e6c31]" />
+                <ExternalLink className="w-3 h-3 text-[#23533f]" />
               </a>
             )}
 
             <button
               type="button"
               onClick={() => setIsCredentialsModalOpen(true)}
-              className="py-1.5 px-3 rounded-xl bg-[#f2ebd9] hover:bg-[#e6dcc6] text-[#544331] text-xs font-medium tracking-wide flex items-center gap-1.5 transition-colors border border-[#d9ccb6] cursor-pointer"
+              className="py-1.5 px-3 rounded-xl bg-[#e3ede6] hover:bg-[#d5e5da] text-[#1c2e22] text-xs font-medium tracking-wide flex items-center gap-1.5 transition-colors border border-[#c3d6c8] cursor-pointer"
               title="Admin Security & Password"
             >
-              <KeyRound className="w-3.5 h-3.5 text-[#8e6c31]" />
+              <KeyRound className="w-3.5 h-3.5 text-[#23533f]" />
               <span className="hidden sm:inline">Credentials</span>
             </button>
 
             <button
               type="button"
               onClick={onLogout}
-              className="p-1.5 rounded-xl text-[#7c6954] hover:text-[#3d3023] hover:bg-[#ede5da] transition-colors cursor-pointer"
+              className="p-1.5 rounded-xl text-[#5c6e61] hover:text-[#162019] hover:bg-[#e4ebe2] transition-colors cursor-pointer"
               title="Sign Out"
             >
               <LogOut className="w-4 h-4" />
@@ -374,16 +374,16 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
       <main className="max-w-7xl mx-auto px-4 sm:px-8 py-8 space-y-8">
         {loading ? (
           <div className="text-center py-24">
-            <div className="w-8 h-8 rounded-full border-2 border-[#8e6c31] border-t-transparent animate-spin mx-auto mb-3" />
-            <p className="font-serif text-[#695642]">Loading event details...</p>
+            <div className="w-8 h-8 rounded-full border-2 border-[#23533f] border-t-transparent animate-spin mx-auto mb-3" />
+            <p className="font-serif text-lg text-[#45574a]">Loading event details...</p>
           </div>
         ) : !currentEvent ? (
-          <div className="max-w-md mx-auto text-center py-20 px-6 bg-white rounded-3xl border border-[#ded0be] shadow-sm">
-            <div className="w-14 h-14 rounded-2xl bg-[#f5ede2] text-[#8e6c31] flex items-center justify-center mx-auto mb-4">
+          <div className="max-w-md mx-auto text-center py-20 px-6 bg-white rounded-3xl border border-[#d5dfd3] shadow-sm">
+            <div className="w-14 h-14 rounded-2xl bg-[#e3ede6] text-[#23533f] flex items-center justify-center mx-auto mb-4">
               <Sparkles className="w-7 h-7" />
             </div>
-            <h2 className="font-serif text-2xl text-[#2b221a]">No Events Created Yet</h2>
-            <p className="text-xs text-[#73604d] mt-2 mb-6 leading-relaxed">
+            <h2 className="font-serif text-2xl text-[#162019]">No Events Created Yet</h2>
+            <p className="text-xs text-[#66786b] mt-2 mb-6 leading-relaxed">
               Create your first celebration invitation to start receiving personalized guest RSVPs.
             </p>
             <button
@@ -392,7 +392,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                 setEventToEdit(null);
                 setIsEventModalOpen(true);
               }}
-              className="py-3 px-6 rounded-xl bg-[#8e6c31] text-white text-xs font-semibold tracking-wide shadow-md shadow-[#8e6c31]/20 hover:bg-[#785924] transition-colors"
+              className="py-3 px-6 rounded-xl bg-[#23533f] text-white text-xs font-semibold tracking-wide shadow-md shadow-[#23533f]/20 hover:bg-[#1a4030] transition-colors cursor-pointer"
             >
               + Create Your First Event
             </button>
@@ -400,54 +400,54 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
         ) : (
           <>
             {/* EVENT HERO SUMMARY CARD */}
-            <div className="bg-[#fffdfa] rounded-3xl border border-[#ded0be] shadow-sm p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 relative overflow-hidden">
+            <div className="bg-[#fbfcfa] rounded-3xl border border-[#d5dfd3] shadow-sm p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 relative overflow-hidden">
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
                 {currentEvent.imageUrl ? (
                   <img
                     src={currentEvent.imageUrl}
                     alt={currentEvent.title}
                     referrerPolicy="no-referrer"
-                    className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover border border-[#ded0be] shadow-xs shrink-0"
+                    className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover border border-[#d5dfd3] shadow-xs shrink-0"
                   />
                 ) : (
-                  <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-[#f5ede2] border border-[#d9ccb6] flex items-center justify-center text-[#8e6c31] font-serif text-3xl shrink-0">
+                  <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-[#e3ede6] border border-[#c3d6c8] flex items-center justify-center text-[#23533f] font-serif text-3xl shrink-0">
                     ✦
                   </div>
                 )}
 
                 <div>
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f4ece0] text-[#78634e] text-xs font-medium mb-2 border border-[#ded0be]">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#edf1eb] text-[#45574a] text-xs font-medium mb-2 border border-[#d5dfd3]">
                     <span>{currentEvent.celebrationType || 'Celebration'}</span>
                     <span>•</span>
-                    <span className="font-mono text-[11px] text-[#8e6c31]">
+                    <span className="font-mono text-[11px] text-[#23533f]">
                       /{currentEvent.slug}
                     </span>
                   </div>
 
                   {currentEvent.title ? (
-                    <h1 className="font-serif text-2xl sm:text-3xl text-[#2b221a] font-normal leading-tight">
+                    <h1 className="font-serif text-2xl sm:text-3xl text-[#162019] font-normal leading-tight">
                       {currentEvent.title}
                     </h1>
                   ) : (
-                    <h1 className="font-serif text-2xl sm:text-3xl text-[#2b221a] font-normal leading-tight">
+                    <h1 className="font-serif text-2xl sm:text-3xl text-[#162019] font-normal leading-tight">
                       {currentEvent.hostNames}
                     </h1>
                   )}
 
                   {currentEvent.title ? (
-                    <p className="text-sm text-[#544331] mt-1 font-medium">
+                    <p className="text-sm text-[#45574a] mt-1 font-medium">
                       {currentEvent.hostNames}
                     </p>
                   ) : null}
 
-                  <div className="flex flex-wrap items-center gap-4 text-xs text-[#786450] mt-3">
+                  <div className="flex flex-wrap items-center gap-4 text-xs text-[#66786b] mt-3">
                     <span className="flex items-center gap-1.5">
-                      <Calendar className="w-3.5 h-3.5 text-[#8e6c31]" />
+                      <Calendar className="w-3.5 h-3.5 text-[#23533f]" />
                       {currentEvent.date} {currentEvent.time && `• ${currentEvent.time}`}
                     </span>
                     {currentEvent.venueName && (
                       <span className="flex items-center gap-1.5">
-                        <MapPin className="w-3.5 h-3.5 text-[#8e6c31]" />
+                        <MapPin className="w-3.5 h-3.5 text-[#23533f]" />
                         {currentEvent.venueName}
                       </span>
                     )}
@@ -456,14 +456,14 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
               </div>
 
               {/* Event Level Quick Actions */}
-              <div className="flex flex-wrap items-center gap-2.5 w-full lg:w-auto pt-4 lg:pt-0 border-t lg:border-t-0 border-[#ebdcc9]">
+              <div className="flex flex-wrap items-center gap-2.5 w-full lg:w-auto pt-4 lg:pt-0 border-t lg:border-t-0 border-[#dce5dd]">
                 <button
                   type="button"
                   onClick={() => {
                     setShareGuest(null);
                     setIsShareModalOpen(true);
                   }}
-                  className="py-2.5 px-4 rounded-xl bg-[#8e6c31] hover:bg-[#785924] text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-2xs transition-colors cursor-pointer"
+                  className="py-2.5 px-4 rounded-xl bg-[#23533f] hover:bg-[#1a4030] text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-2xs transition-colors cursor-pointer"
                 >
                   <Share2 className="w-3.5 h-3.5" />
                   <span>Share Invite & QR</span>
@@ -475,16 +475,16 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                     setEventToEdit(currentEvent);
                     setIsEventModalOpen(true);
                   }}
-                  className="py-2.5 px-3.5 rounded-xl bg-[#f2ebd9] hover:bg-[#e6dcc6] text-[#4d3d2b] text-xs font-medium tracking-wide flex items-center gap-1.5 border border-[#d9ccb6] transition-colors cursor-pointer"
+                  className="py-2.5 px-3.5 rounded-xl bg-[#e3ede6] hover:bg-[#d5e5da] text-[#1c2e22] text-xs font-medium tracking-wide flex items-center gap-1.5 border border-[#c3d6c8] transition-colors cursor-pointer"
                 >
-                  <Edit className="w-3.5 h-3.5 text-[#8e6c31]" />
+                  <Edit className="w-3.5 h-3.5 text-[#23533f]" />
                   <span>Edit Details</span>
                 </button>
 
                 <button
                   type="button"
                   onClick={() => requestDeleteEvent(currentEvent.id, currentEvent.title)}
-                  className="p-2.5 rounded-xl bg-[#faf4ec] hover:bg-red-50 text-[#8e7456] hover:text-red-700 border border-[#e5d8c6] hover:border-red-200 transition-colors cursor-pointer"
+                  className="p-2.5 rounded-xl bg-[#f4f6f3] hover:bg-red-50 text-[#5c6e61] hover:text-red-700 border border-[#d5dfd3] hover:border-red-200 transition-colors cursor-pointer"
                   title="Delete Event"
                 >
                   <Trash2 className="w-4 h-4" />
@@ -494,21 +494,21 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
 
             {/* LIVE RSVP METRICS CARDS */}
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4">
-              <div className="bg-[#fffdfa] p-4 sm:p-5 rounded-2xl border border-[#ded0be] shadow-2xs">
-                <div className="flex items-center justify-between text-[#8c7762] mb-1.5">
+              <div className="bg-[#fbfcfa] p-4 sm:p-5 rounded-2xl border border-[#d5dfd3] shadow-2xs">
+                <div className="flex items-center justify-between text-[#5c6e61] mb-1.5">
                   <span className="text-[11px] font-semibold uppercase tracking-wider">
                     Total Invitees
                   </span>
-                  <Users className="w-4 h-4 text-[#8e6c31]" />
+                  <Users className="w-4 h-4 text-[#23533f]" />
                 </div>
-                <div className="font-serif text-2xl sm:text-3xl text-[#2b221a] font-normal">
+                <div className="font-serif text-2xl sm:text-3xl text-[#162019] font-normal">
                   {metrics.totalInvitees}
                 </div>
-                <p className="text-[11px] text-[#917f6c] mt-0.5">Guest records</p>
+                <p className="text-[11px] text-[#66786b] mt-0.5">Guest records</p>
               </div>
 
-              <div className="bg-[#fffdfa] p-4 sm:p-5 rounded-2xl border border-[#ded0be] shadow-2xs">
-                <div className="flex items-center justify-between text-[#2e593c] mb-1.5">
+              <div className="bg-[#fbfcfa] p-4 sm:p-5 rounded-2xl border border-[#d5dfd3] shadow-2xs">
+                <div className="flex items-center justify-between text-[#23533f] mb-1.5">
                   <span className="text-[11px] font-semibold uppercase tracking-wider">
                     Attending
                   </span>
@@ -517,23 +517,23 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                 <div className="font-serif text-2xl sm:text-3xl text-emerald-900 font-normal">
                   {metrics.attendingCount}
                 </div>
-                <p className="text-[11px] text-[#63876e] mt-0.5">Confirmed parties</p>
+                <p className="text-[11px] text-[#52705a] mt-0.5">Confirmed parties</p>
               </div>
 
-              <div className="bg-[#fffdfa] p-4 sm:p-5 rounded-2xl border border-[#ded0be] shadow-2xs">
-                <div className="flex items-center justify-between text-[#6e5845] mb-1.5">
+              <div className="bg-[#fbfcfa] p-4 sm:p-5 rounded-2xl border border-[#d5dfd3] shadow-2xs">
+                <div className="flex items-center justify-between text-[#55645a] mb-1.5">
                   <span className="text-[11px] font-semibold uppercase tracking-wider">
                     Declined
                   </span>
                   <XCircle className="w-4 h-4 text-neutral-500" />
                 </div>
-                <div className="font-serif text-2xl sm:text-3xl text-[#3d3125] font-normal">
+                <div className="font-serif text-2xl sm:text-3xl text-[#2a3b2e] font-normal">
                   {metrics.declinedCount}
                 </div>
-                <p className="text-[11px] text-[#8e7a68] mt-0.5">Cannot attend</p>
+                <p className="text-[11px] text-[#66786b] mt-0.5">Cannot attend</p>
               </div>
 
-              <div className="bg-[#fffdfa] p-4 sm:p-5 rounded-2xl border border-[#ded0be] shadow-2xs">
+              <div className="bg-[#fbfcfa] p-4 sm:p-5 rounded-2xl border border-[#d5dfd3] shadow-2xs">
                 <div className="flex items-center justify-between text-[#8a6829] mb-1.5">
                   <span className="text-[11px] font-semibold uppercase tracking-wider">
                     Pending
@@ -546,28 +546,28 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                 <p className="text-[11px] text-[#99815a] mt-0.5">Awaiting reply</p>
               </div>
 
-              <div className="col-span-2 sm:col-span-1 bg-gradient-to-br from-[#f6eee2] to-[#ede2d1] p-4 sm:p-5 rounded-2xl border border-[#dbcbb5] shadow-2xs">
-                <div className="flex items-center justify-between text-[#695123] mb-1.5">
+              <div className="col-span-2 sm:col-span-1 bg-gradient-to-br from-[#e3ede6] to-[#d4e4d8] p-4 sm:p-5 rounded-2xl border border-[#b9d0bf] shadow-2xs">
+                <div className="flex items-center justify-between text-[#1a4030] mb-1.5">
                   <span className="text-[11px] font-bold uppercase tracking-wider">
                     Total Headcount
                   </span>
-                  <UserCheck className="w-4 h-4 text-[#8e6c31]" />
+                  <UserCheck className="w-4 h-4 text-[#23533f]" />
                 </div>
-                <div className="font-serif text-2xl sm:text-3xl text-[#382b13] font-bold">
+                <div className="font-serif text-2xl sm:text-3xl text-[#122e22] font-bold">
                   {metrics.totalHeadcount}
                 </div>
-                <p className="text-[11px] text-[#756243] mt-0.5">Seats & plates required</p>
+                <p className="text-[11px] text-[#355c48] mt-0.5">Seats & plates required</p>
               </div>
             </div>
 
             {/* GUEST LIST & RSVP TRACKER */}
-            <div className="bg-[#fffdfa] rounded-3xl border border-[#ded0be] shadow-sm overflow-hidden">
-              <div className="p-5 sm:p-6 border-b border-[#ebdcc9] flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div className="bg-[#fbfcfa] rounded-3xl border border-[#d5dfd3] shadow-sm overflow-hidden">
+              <div className="p-5 sm:p-6 border-b border-[#dce5dd] flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
                 <div>
-                  <h2 className="font-serif text-xl text-[#2b221a] font-normal">
+                  <h2 className="font-serif text-xl text-[#162019] font-normal">
                     Guest List & RSVP Tracker
                   </h2>
-                  <p className="text-xs text-[#786450] mt-0.5">
+                  <p className="text-xs text-[#66786b] mt-0.5">
                     Manage guest codes, contact details, notes, and attendance confirmations.
                   </p>
                 </div>
@@ -577,9 +577,9 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                     type="button"
                     onClick={() => exportGuestsToCSV(guests, currentEvent.title || currentEvent.hostNames)}
                     disabled={guests.length === 0}
-                    className="py-2 px-3 rounded-xl bg-[#f2ebd9] hover:bg-[#e6dcc6] text-[#4d3d2b] text-xs font-medium tracking-wide flex items-center gap-1.5 border border-[#d9ccb6] disabled:opacity-40 transition-colors cursor-pointer"
+                    className="py-2 px-3 rounded-xl bg-[#e3ede6] hover:bg-[#d5e5da] text-[#1c2e22] text-xs font-medium tracking-wide flex items-center gap-1.5 border border-[#c3d6c8] disabled:opacity-40 transition-colors cursor-pointer"
                   >
-                    <Download className="w-3.5 h-3.5 text-[#8e6c31]" />
+                    <Download className="w-3.5 h-3.5 text-[#23533f]" />
                     <span>Export CSV</span>
                   </button>
 
@@ -595,9 +595,9 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                   <button
                     type="button"
                     onClick={() => csvInputRef.current?.click()}
-                    className="py-2 px-3 rounded-xl bg-[#f2ebd9] hover:bg-[#e6dcc6] text-[#4d3d2b] text-xs font-medium tracking-wide flex items-center gap-1.5 border border-[#d9ccb6] transition-colors cursor-pointer"
+                    className="py-2 px-3 rounded-xl bg-[#e3ede6] hover:bg-[#d5e5da] text-[#1c2e22] text-xs font-medium tracking-wide flex items-center gap-1.5 border border-[#c3d6c8] transition-colors cursor-pointer"
                   >
-                    <Upload className="w-3.5 h-3.5 text-[#8e6c31]" />
+                    <Upload className="w-3.5 h-3.5 text-[#23533f]" />
                     <span>Import CSV</span>
                   </button>
 
@@ -607,7 +607,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                       setGuestToEdit(null);
                       setIsGuestModalOpen(true);
                     }}
-                    className="py-2 px-4 rounded-xl bg-[#8e6c31] hover:bg-[#785924] text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-2xs transition-colors cursor-pointer"
+                    className="py-2 px-4 rounded-xl bg-[#23533f] hover:bg-[#1a4030] text-white text-xs font-semibold tracking-wide flex items-center gap-1.5 shadow-2xs transition-colors cursor-pointer"
                   >
                     <Plus className="w-3.5 h-3.5" />
                     <span>Add Guest</span>
@@ -616,19 +616,19 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
               </div>
 
               {/* Filters & Search Row */}
-              <div className="p-4 sm:px-6 bg-[#faf6ef] border-b border-[#ebdcc9] flex flex-col sm:flex-row items-center justify-between gap-3">
+              <div className="p-4 sm:px-6 bg-[#f4f6f3] border-b border-[#dce5dd] flex flex-col sm:flex-row items-center justify-between gap-3">
                 <div className="relative w-full sm:w-72">
                   <input
                     type="text"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search by name, code, or phone..."
-                    className="w-full pl-9 pr-3.5 py-1.5 rounded-xl bg-white border border-[#d9ccb6] text-xs text-[#2b221a] focus:outline-hidden focus:ring-1 focus:ring-[#8e6c31]"
+                    className="w-full pl-9 pr-3.5 py-1.5 rounded-xl bg-white border border-[#c2d0bf] text-xs text-[#162019] focus:outline-hidden focus:ring-1 focus:ring-[#23533f]"
                   />
-                  <Search className="w-3.5 h-3.5 text-[#917e6b] absolute left-3 top-2.5" />
+                  <Search className="w-3.5 h-3.5 text-[#66786b] absolute left-3 top-2.5" />
                 </div>
 
-                <div className="flex items-center gap-1 bg-[#ede4d6] p-1 rounded-xl w-full sm:w-auto justify-center">
+                <div className="flex items-center gap-1 bg-[#e4ebe2] p-1 rounded-xl w-full sm:w-auto justify-center">
                   {(['all', 'attending', 'declined', 'pending'] as const).map((st) => (
                     <button
                       key={st}
@@ -636,8 +636,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                       onClick={() => setStatusFilter(st)}
                       className={`px-3 py-1 rounded-lg text-xs font-medium capitalize transition-all cursor-pointer ${
                         statusFilter === st
-                          ? 'bg-white text-[#2b221a] shadow-xs'
-                          : 'text-[#6e5a46] hover:text-[#2b221a]'
+                          ? 'bg-white text-[#162019] shadow-xs'
+                          : 'text-[#45574a] hover:text-[#162019]'
                       }`}
                     >
                       {st === 'all' ? `All (${guests.length})` : st}
@@ -649,12 +649,12 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
               {/* Guests Table */}
               {filteredGuests.length === 0 ? (
                 <div className="text-center py-16 px-4">
-                  <p className="font-serif text-lg text-[#5a4837]">
+                  <p className="font-serif text-lg text-[#45574a]">
                     {guests.length === 0
                       ? 'No guests registered yet'
                       : 'No guests match the search filter'}
                   </p>
-                  <p className="text-xs text-[#8c7965] mt-1 max-w-sm mx-auto">
+                  <p className="text-xs text-[#66786b] mt-1 max-w-sm mx-auto">
                     {guests.length === 0
                       ? 'Add individual guests with assigned invite codes, or import your guest list in bulk via CSV.'
                       : 'Try resetting your search query or switching status filters.'}
@@ -667,14 +667,14 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                           setGuestToEdit(null);
                           setIsGuestModalOpen(true);
                         }}
-                        className="py-2.5 px-4 rounded-xl bg-[#8e6c31] text-white text-xs font-semibold hover:bg-[#785924] transition-colors"
+                        className="py-2.5 px-4 rounded-xl bg-[#23533f] text-white text-xs font-semibold hover:bg-[#1a4030] transition-colors cursor-pointer"
                       >
                         + Add First Guest
                       </button>
                       <button
                         type="button"
                         onClick={() => csvInputRef.current?.click()}
-                        className="py-2.5 px-4 rounded-xl bg-[#f2ebd9] text-[#4d3d2b] text-xs font-medium border border-[#d9ccb6] hover:bg-[#e6dcc6] transition-colors"
+                        className="py-2.5 px-4 rounded-xl bg-[#e3ede6] text-[#1c2e22] text-xs font-medium border border-[#c3d6c8] hover:bg-[#d5e5da] transition-colors cursor-pointer"
                       >
                         Import from CSV
                       </button>
@@ -683,8 +683,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                 </div>
               ) : (
                 <div className="overflow-x-auto">
-                  <table className="w-full text-left text-xs text-[#3d3227]">
-                    <thead className="bg-[#faf6ef] text-[#7a6754] uppercase tracking-wider text-[11px] font-semibold border-b border-[#ebdcc9]">
+                  <table className="w-full text-left text-xs text-[#2a3b2e]">
+                    <thead className="bg-[#f4f6f3] text-[#5c6e61] uppercase tracking-wider text-[11px] font-semibold border-b border-[#dce5dd]">
                       <tr>
                         <th className="py-3 px-4 sm:px-6">Guest / Party</th>
                         <th className="py-3 px-3">Guest Code</th>
@@ -694,25 +694,25 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                         <th className="py-3 px-4 sm:px-6 text-right">Actions</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-[#ebdcc9]">
+                    <tbody className="divide-y divide-[#dce5dd]">
                       {filteredGuests.map((guest) => (
                         <tr
                           key={guest.id}
-                          className="hover:bg-[#fbf8f3] transition-colors"
+                          className="hover:bg-[#f4f6f3]/70 transition-colors"
                         >
                           <td className="py-3.5 px-4 sm:px-6">
-                            <div className="font-semibold text-sm text-[#2b221a]">
+                            <div className="font-semibold text-sm text-[#162019]">
                               {guest.name}
                             </div>
                             {guest.mobileNumber && (
-                              <div className="text-[11px] text-[#85725f] mt-0.5">
+                              <div className="text-[11px] text-[#66786b] mt-0.5">
                                 {guest.mobileNumber}
                               </div>
                             )}
                           </td>
 
                           <td className="py-3.5 px-3">
-                            <span className="font-mono bg-[#f2ebd9] px-2 py-0.5 rounded text-[#59442b] text-[11px] border border-[#ded0be]">
+                            <span className="font-mono bg-[#edf1eb] px-2 py-0.5 rounded text-[#23533f] text-[11px] border border-[#d5dfd3]">
                               {guest.guestCode}
                             </span>
                           </td>
@@ -721,7 +721,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                             <span
                               className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium ${
                                 guest.status === 'attending'
-                                  ? 'bg-emerald-100 text-emerald-800 border border-emerald-200'
+                                  ? 'bg-[#e3ede6] text-[#1a4030] border border-[#b7d1bf]'
                                   : guest.status === 'declined'
                                   ? 'bg-neutral-100 text-neutral-700 border border-neutral-200'
                                   : 'bg-amber-100 text-amber-800 border border-amber-200'
@@ -733,32 +733,32 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                             </span>
                           </td>
 
-                          <td className="py-3.5 px-3 font-medium text-[#2d251e]">
+                          <td className="py-3.5 px-3 font-medium text-[#162019]">
                             {guest.status === 'attending' ? (
                               <span>
                                 {guest.attendingCount}{' '}
-                                <span className="text-[#8e7b68] font-normal">
+                                <span className="text-[#66786b] font-normal">
                                   / max {guest.maxGuests}
                                 </span>
                               </span>
                             ) : (
-                              <span className="text-[#998774]">—</span>
+                              <span className="text-[#7c9082]">—</span>
                             )}
                           </td>
 
                           <td className="py-3.5 px-3 hidden md:table-cell max-w-xs truncate">
                             {guest.dietaryPreferences && (
-                              <span className="inline-block bg-[#f3ede1] text-[#695540] text-[11px] px-2 py-0.5 rounded mr-1.5">
+                              <span className="inline-block bg-[#edf1eb] text-[#45574a] text-[11px] px-2 py-0.5 rounded mr-1.5">
                                 🍽️ {guest.dietaryPreferences}
                               </span>
                             )}
                             {guest.notes && (
-                              <span className="text-[11px] text-[#7d6955] italic">
+                              <span className="text-[11px] text-[#5c6e61] italic">
                                 "{guest.notes}"
                               </span>
                             )}
                             {!guest.dietaryPreferences && !guest.notes && (
-                              <span className="text-[#b5a695] text-[11px]">None</span>
+                              <span className="text-[#8a9b8e] text-[11px]">None</span>
                             )}
                           </td>
 
@@ -770,7 +770,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                                   setShareGuest(guest);
                                   setIsShareModalOpen(true);
                                 }}
-                                className="p-1.5 rounded-lg text-[#8e6c31] hover:bg-[#f2ebd9] transition-colors cursor-pointer"
+                                className="p-1.5 rounded-lg text-[#23533f] hover:bg-[#e3ede6] transition-colors cursor-pointer"
                                 title="Share personalized invite"
                               >
                                 <Share2 className="w-4 h-4" />
@@ -782,7 +782,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                                   setGuestToEdit(guest);
                                   setIsGuestModalOpen(true);
                                 }}
-                                className="p-1.5 rounded-lg text-[#614e3b] hover:bg-[#f2ebd9] transition-colors cursor-pointer"
+                                className="p-1.5 rounded-lg text-[#45574a] hover:bg-[#e3ede6] transition-colors cursor-pointer"
                                 title="Edit guest"
                               >
                                 <Edit className="w-4 h-4" />
@@ -791,7 +791,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
                               <button
                                 type="button"
                                 onClick={() => requestDeleteGuest(guest.id, guest.name)}
-                                className="p-1.5 rounded-lg text-[#8c745d] hover:text-red-700 hover:bg-red-50 transition-colors cursor-pointer"
+                                className="p-1.5 rounded-lg text-[#66786b] hover:text-red-700 hover:bg-red-50 transition-colors cursor-pointer"
                                 title="Delete guest"
                               >
                                 <Trash2 className="w-4 h-4" />
@@ -864,37 +864,37 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
       {/* Custom In-App Delete Confirmation Modal */}
       {deleteTarget && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/55 backdrop-blur-xs">
-          <div className="w-full max-w-md bg-[#fffefc] rounded-3xl border border-[#ebdcc9] shadow-2xl overflow-hidden p-6 sm:p-7 animate-in fade-in zoom-in-95 duration-200">
+          <div className="w-full max-w-md bg-[#fbfcfa] rounded-3xl border border-[#d5dfd3] shadow-2xl overflow-hidden p-6 sm:p-7 animate-in fade-in zoom-in-95 duration-200">
             <div className="flex items-start gap-4">
               <div className="w-12 h-12 rounded-2xl bg-red-50 border border-red-200 text-red-600 flex items-center justify-center shrink-0">
                 <Trash2 className="w-6 h-6" />
               </div>
               <div className="flex-1">
-                <h3 className="font-serif text-xl text-[#2b221a] font-normal">
+                <h3 className="font-serif text-xl text-[#162019] font-normal">
                   {deleteTarget.type === 'guest' ? 'Delete Guest Record' : 'Delete Event Invitation'}
                 </h3>
-                <p className="text-xs text-[#735e49] mt-2 leading-relaxed">
+                <p className="text-xs text-[#5c6e61] mt-2 leading-relaxed">
                   {deleteTarget.type === 'guest' ? (
                     <>
                       Are you sure you want to remove{' '}
-                      <strong className="text-[#2b221a] font-semibold">{deleteTarget.name}</strong> from this event? This will revoke their personalized invite code and clear their RSVP status.
+                      <strong className="text-[#162019] font-semibold">{deleteTarget.name}</strong> from this event? This will revoke their personalized invite code and clear their RSVP status.
                     </>
                   ) : (
                     <>
                       Are you sure you want to permanently delete{' '}
-                      <strong className="text-[#2b221a] font-semibold">{deleteTarget.name}</strong>? All registered guest records and RSVP statuses will be deleted. This cannot be undone.
+                      <strong className="text-[#162019] font-semibold">{deleteTarget.name}</strong>? All registered guest records and RSVP statuses will be deleted. This cannot be undone.
                     </>
                   )}
                 </p>
               </div>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-[#ede2d4] flex items-center justify-end gap-3">
+            <div className="mt-6 pt-4 border-t border-[#dce5dd] flex items-center justify-end gap-3">
               <button
                 type="button"
                 disabled={isDeleting}
                 onClick={() => setDeleteTarget(null)}
-                className="py-2.5 px-4 rounded-xl bg-[#ede4d6] hover:bg-[#e2d5c2] text-[#52412e] text-xs font-semibold tracking-wide transition-colors cursor-pointer disabled:opacity-50"
+                className="py-2.5 px-4 rounded-xl bg-[#e4ebe2] hover:bg-[#d6e1d4] text-[#2a3b2e] text-xs font-semibold tracking-wide transition-colors cursor-pointer disabled:opacity-50"
               >
                 Cancel
               </button>
@@ -920,21 +920,21 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ token, onLogout 
 
       {/* In-App Toast Notification Banner */}
       {toast && (
-        <div className="fixed bottom-6 right-6 z-50 max-w-sm flex items-center gap-3 px-4 py-3 rounded-2xl shadow-xl border bg-white border-[#ebdcc9] animate-in fade-in slide-in-from-bottom-2 duration-200">
+        <div className="fixed bottom-6 right-6 z-50 max-w-sm flex items-center gap-3 px-4 py-3 rounded-2xl shadow-xl border bg-white border-[#d5dfd3] animate-in fade-in slide-in-from-bottom-2 duration-200">
           <div
             className={`w-7 h-7 rounded-xl flex items-center justify-center shrink-0 ${
               toast.type === 'success'
-                ? 'bg-emerald-100 text-emerald-700'
+                ? 'bg-[#e3ede6] text-[#23533f]'
                 : 'bg-red-100 text-red-700'
             }`}
           >
             {toast.type === 'success' ? <Check className="w-4 h-4" /> : <AlertTriangle className="w-4 h-4" />}
           </div>
-          <p className="text-xs font-medium text-[#2d241c] flex-1">{toast.message}</p>
+          <p className="text-xs font-medium text-[#162019] flex-1">{toast.message}</p>
           <button
             type="button"
             onClick={() => setToast(null)}
-            className="text-[#998774] hover:text-[#2d241c] p-1 cursor-pointer"
+            className="text-[#66786b] hover:text-[#162019] p-1 cursor-pointer"
           >
             <X className="w-3.5 h-3.5" />
           </button>
