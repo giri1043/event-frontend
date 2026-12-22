@@ -54,17 +54,17 @@ export const ShareModal: React.FC<ShareModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/50 backdrop-blur-xs overflow-y-auto">
-      <div className="w-full max-w-lg bg-[#fffefc] rounded-3xl border border-[#ded0be] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col">
-        <div className="p-5 sm:px-8 border-b border-[#ebdcc9] bg-[#faf6ef] flex items-center justify-between shrink-0">
+      <div className="w-full max-w-lg bg-[#fbfcfa] rounded-3xl border border-[#d5dfd3] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col">
+        <div className="p-5 sm:px-8 border-b border-[#dce5dd] bg-[#f4f6f3] flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-[#f2ebd9] border border-[#d9ccb6] flex items-center justify-center text-[#8e6c31]">
+            <div className="w-9 h-9 rounded-xl bg-[#e3ede6] border border-[#c3d6c8] flex items-center justify-center text-[#23533f]">
               <Share2 className="w-4 h-4" />
             </div>
             <div>
-              <span className="text-[11px] font-bold uppercase tracking-widest text-[#8e6c31]">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#23533f]">
                 Quick Share
               </span>
-              <h2 className="font-serif text-xl text-[#2d241c] font-normal">
+              <h2 className="font-serif text-xl text-[#162019] font-normal">
                 Share Digital Invitation
               </h2>
             </div>
@@ -72,7 +72,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="w-9 h-9 rounded-full bg-[#ede4d6] hover:bg-[#e2d5c2] text-[#544331] flex items-center justify-center transition-colors cursor-pointer"
+            className="w-9 h-9 rounded-full bg-[#e4ebe2] hover:bg-[#d6e1d4] text-[#2a3b2e] flex items-center justify-center transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -80,13 +80,13 @@ export const ShareModal: React.FC<ShareModalProps> = ({
 
         <div className="p-5 sm:p-8 overflow-y-auto space-y-6">
           <div>
-            <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1.5">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1.5">
               Select Recipient Type
             </label>
             <select
               value={selectedGuestId}
               onChange={(e) => setSelectedGuestId(e.target.value)}
-              className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+              className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
             >
               <option value="">🌐 General Public Invitation Link (Anyone can RSVP)</option>
               {guests.map((g) => (
@@ -95,25 +95,25 @@ export const ShareModal: React.FC<ShareModalProps> = ({
                 </option>
               ))}
             </select>
-            <p className="text-[11px] text-[#917f6c] mt-1">
+            <p className="text-[11px] text-[#66786b] mt-1">
               {currentGuest
                 ? `Personalized invite for ${currentGuest.name}. Opens envelope with personalized greeting.`
                 : 'General link for open distribution or group announcements.'}
             </p>
           </div>
 
-          <div className="flex flex-col items-center justify-center p-6 rounded-2xl bg-[#faf6ef] border border-[#ded0be] text-center">
+          <div className="flex flex-col items-center justify-center p-6 rounded-2xl bg-[#f4f6f3] border border-[#d5dfd3] text-center">
             <QRCodeCanvas value={fullUrl} size={180} />
-            <p className="text-xs text-[#6e5a46] mt-3 font-medium">
+            <p className="text-xs text-[#45574a] mt-3 font-medium">
               Scan to preview or open invitation on mobile
             </p>
-            <span className="text-[11px] text-[#998774] font-mono mt-0.5">
+            <span className="text-[11px] text-[#66786b] font-mono mt-0.5">
               {invitePath}
             </span>
           </div>
 
           <div>
-            <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1.5">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1.5">
               Direct Invitation URL
             </label>
             <div className="flex items-center gap-2">
@@ -121,12 +121,12 @@ export const ShareModal: React.FC<ShareModalProps> = ({
                 type="text"
                 readOnly
                 value={fullUrl}
-                className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-xs font-mono text-[#2d251d] truncate select-all"
+                className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-xs font-mono text-[#162019] truncate select-all"
               />
               <button
                 type="button"
                 onClick={handleCopy}
-                className="px-4 py-2.5 rounded-xl bg-[#8e6c31] hover:bg-[#785924] text-white text-xs font-semibold tracking-wide transition-colors cursor-pointer flex items-center gap-1.5 shrink-0"
+                className="px-4 py-2.5 rounded-xl bg-[#23533f] hover:bg-[#1a4030] text-white text-xs font-semibold tracking-wide transition-colors cursor-pointer flex items-center gap-1.5 shrink-0"
               >
                 {copied ? (
                   <>
@@ -144,7 +144,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
           </div>
 
           <div className="space-y-2.5 pt-2">
-            <span className="block text-xs font-semibold uppercase tracking-wider text-[#695642]">
+            <span className="block text-xs font-semibold uppercase tracking-wider text-[#45574a]">
               One-Click Direct Sharing
             </span>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -160,7 +160,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
 
               <a
                 href={smsUrl}
-                className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#4a6b82] hover:bg-[#3d596e] text-white font-medium text-xs tracking-wide shadow-sm transition-all"
+                className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#3d5c6e] hover:bg-[#2f4958] text-white font-medium text-xs tracking-wide shadow-sm transition-all"
               >
                 <Share2 className="w-4 h-4" />
                 <span>Send via SMS / Text</span>
@@ -171,7 +171,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
               href={invitePath}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl bg-[#ede4d6] hover:bg-[#e2d5c2] text-[#4d3d2c] font-medium text-xs tracking-wide transition-colors"
+              className="w-full flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl bg-[#e4ebe2] hover:bg-[#d6e1d4] text-[#2a3b2e] font-medium text-xs tracking-wide transition-colors"
             >
               <span>Test Preview in New Tab</span>
               <ExternalLink className="w-3.5 h-3.5" />
