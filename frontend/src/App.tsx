@@ -132,9 +132,9 @@ export default function App() {
   /* ========================================================================= */
   if (loadingPublic) {
     return (
-      <div className="min-h-screen bg-[#faf8f5] flex flex-col items-center justify-center p-4">
-        <div className="w-10 h-10 rounded-full border-2 border-[#8e6c31] border-t-transparent animate-spin mb-4" />
-        <p className="font-serif text-lg text-[#5a4634] italic">
+      <div className="min-h-screen bg-[#f4f6f3] flex flex-col items-center justify-center p-4">
+        <div className="w-10 h-10 rounded-full border-2 border-[#23533f] border-t-transparent animate-spin mb-4" />
+        <p className="font-serif text-xl text-[#45574a] italic">
           Preparing your invitation...
         </p>
       </div>
@@ -155,28 +155,28 @@ export default function App() {
       : 'Invitation Not Found';
 
     return (
-      <div className="min-h-screen bg-[#faf8f5] flex flex-col items-center justify-center p-6 text-center">
-        <div className="w-14 h-14 rounded-2xl bg-[#f2ebd9] text-[#8e6c31] flex items-center justify-center mb-4">
+      <div className="min-h-screen bg-[#f4f6f3] flex flex-col items-center justify-center p-6 text-center">
+        <div className="w-14 h-14 rounded-2xl bg-[#e3ede6] text-[#23533f] flex items-center justify-center mb-4 border border-[#c3d6c8]">
           <AlertCircle className="w-7 h-7" />
         </div>
-        <h1 className="font-serif text-3xl text-[#2d241c]">
+        <h1 className="font-serif text-3xl text-[#162019]">
           {errorTitle}
         </h1>
-        <p className="text-xs text-[#73604d] mt-2 max-w-sm leading-relaxed">
+        <p className="text-xs text-[#66786b] mt-2 max-w-sm leading-relaxed">
           {publicError || 'The event or personalized invite link could not be located. Please verify the URL provided by your host.'}
         </p>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <button
             type="button"
             onClick={() => navigateTo('/')}
-            className="py-2.5 px-4 rounded-xl bg-[#8e6c31] text-white text-xs font-semibold hover:bg-[#785924] transition-colors"
+            className="py-2.5 px-4 rounded-xl bg-[#23533f] text-white text-xs font-semibold hover:bg-[#1a4030] transition-colors cursor-pointer"
           >
             Go to Home
           </button>
           <button
             type="button"
             onClick={() => navigateTo('/admin')}
-            className="py-2.5 px-4 rounded-xl bg-[#ede4d6] text-[#4d3d2c] text-xs font-medium hover:bg-[#e2d5c2] transition-colors flex items-center gap-1.5"
+            className="py-2.5 px-4 rounded-xl bg-[#e4ebe2] text-[#2a3b2e] text-xs font-medium hover:bg-[#d6e1d4] transition-colors flex items-center gap-1.5 cursor-pointer"
           >
             <Lock className="w-3.5 h-3.5" />
             <span>Host Sign In</span>
