@@ -12,7 +12,7 @@ export const QRCodeCanvas: React.FC<QRCodeProps> = ({
   value,
   size = 200,
   className = '',
-  fgColor = '#1f1b18',
+  fgColor = '#162019',
   bgColor = '#ffffff'
 }) => {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
