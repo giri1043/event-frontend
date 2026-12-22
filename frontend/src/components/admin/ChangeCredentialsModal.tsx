@@ -81,17 +81,17 @@ export const ChangeCredentialsModal: React.FC<ChangeCredentialsModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/50 backdrop-blur-xs overflow-y-auto">
-      <div className="w-full max-w-md bg-[#fffefc] rounded-3xl border border-[#ded0be] shadow-2xl overflow-hidden my-auto">
-        <div className="p-5 sm:px-6 border-b border-[#ebdcc9] bg-[#faf6ef] flex items-center justify-between">
+      <div className="w-full max-w-md bg-[#fbfcfa] rounded-3xl border border-[#d5dfd3] shadow-2xl overflow-hidden my-auto">
+        <div className="p-5 sm:px-6 border-b border-[#dce5dd] bg-[#f4f6f3] flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-xl bg-[#f2ebd9] border border-[#d9ccb6] flex items-center justify-center text-[#8e6c31]">
+            <div className="w-8 h-8 rounded-xl bg-[#e3ede6] border border-[#c3d6c8] flex items-center justify-center text-[#23533f]">
               <Lock className="w-4 h-4" />
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#8e6c31]">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[#23533f]">
                 Security Settings
               </span>
-              <h2 className="font-serif text-lg text-[#2d241c] font-normal">
+              <h2 className="font-serif text-lg text-[#162019] font-normal">
                 Update Admin Credentials
               </h2>
             </div>
@@ -99,7 +99,7 @@ export const ChangeCredentialsModal: React.FC<ChangeCredentialsModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="w-8 h-8 rounded-full bg-[#ede4d6] hover:bg-[#e2d5c2] text-[#544331] flex items-center justify-center transition-colors cursor-pointer"
+            className="w-8 h-8 rounded-full bg-[#e4ebe2] hover:bg-[#d6e1d4] text-[#2a3b2e] flex items-center justify-center transition-colors cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -120,7 +120,7 @@ export const ChangeCredentialsModal: React.FC<ChangeCredentialsModalProps> = ({
           )}
 
           <div>
-            <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
               Current Password *
             </label>
             <input
@@ -129,12 +129,12 @@ export const ChangeCredentialsModal: React.FC<ChangeCredentialsModalProps> = ({
               value={currentPassword}
               onChange={(e) => setCurrentPassword(e.target.value)}
               placeholder="Enter current password"
-              className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-xs text-[#2d251d] focus:outline-hidden focus:ring-1 focus:ring-[#8e6c31]"
+              className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-xs text-[#162019] focus:outline-hidden focus:ring-1 focus:ring-[#23533f]"
             />
           </div>
 
-          <div className="pt-2 border-t border-[#ebdcc9]">
-            <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+          <div className="pt-2 border-t border-[#dce5dd]">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
               New Admin Username (Optional)
             </label>
             <input
@@ -142,12 +142,12 @@ export const ChangeCredentialsModal: React.FC<ChangeCredentialsModalProps> = ({
               value={newUsername}
               onChange={(e) => setNewUsername(e.target.value)}
               placeholder="Leave blank to keep current"
-              className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-xs text-[#2d251d] focus:outline-hidden focus:ring-1 focus:ring-[#8e6c31]"
+              className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-xs text-[#162019] focus:outline-hidden focus:ring-1 focus:ring-[#23533f]"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
               New Password (Optional)
             </label>
             <input
@@ -155,12 +155,12 @@ export const ChangeCredentialsModal: React.FC<ChangeCredentialsModalProps> = ({
               value={newPassword}
               onChange={(e) => setNewPassword(e.target.value)}
               placeholder="Minimum 6 characters"
-              className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-xs text-[#2d251d] focus:outline-hidden focus:ring-1 focus:ring-[#8e6c31]"
+              className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-xs text-[#162019] focus:outline-hidden focus:ring-1 focus:ring-[#23533f]"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
               Confirm New Password
             </label>
             <input
@@ -168,7 +168,7 @@ export const ChangeCredentialsModal: React.FC<ChangeCredentialsModalProps> = ({
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
               placeholder="Re-enter new password"
-              className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-xs text-[#2d251d] focus:outline-hidden focus:ring-1 focus:ring-[#8e6c31]"
+              className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-xs text-[#162019] focus:outline-hidden focus:ring-1 focus:ring-[#23533f]"
             />
           </div>
 
@@ -176,14 +176,14 @@ export const ChangeCredentialsModal: React.FC<ChangeCredentialsModalProps> = ({
             <button
               type="button"
               onClick={onClose}
-              className="px-4 py-2 rounded-xl bg-[#ede4d6] hover:bg-[#e2d5c2] text-[#544331] text-xs font-medium transition-colors cursor-pointer"
+              className="px-4 py-2 rounded-xl bg-[#e4ebe2] hover:bg-[#d6e1d4] text-[#2a3b2e] text-xs font-medium transition-colors cursor-pointer"
             >
               Cancel
             </button>
             <button
               type="submit"
               disabled={loading}
-              className="px-4 py-2 rounded-xl bg-[#8e6c31] hover:bg-[#785924] text-white text-xs font-semibold tracking-wide transition-colors cursor-pointer flex items-center gap-1.5 disabled:opacity-50"
+              className="px-4 py-2 rounded-xl bg-[#23533f] hover:bg-[#1a4030] text-white text-xs font-semibold tracking-wide transition-colors cursor-pointer flex items-center gap-1.5 disabled:opacity-50"
             >
               {loading ? (
                 <div className="w-3.5 h-3.5 rounded-full border-2 border-white/40 border-t-white animate-spin" />
