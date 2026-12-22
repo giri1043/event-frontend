@@ -74,29 +74,29 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
       : 'object-top';
 
   let containerClass =
-    'relative w-full aspect-[4/5] sm:aspect-[3/4] max-h-[580px] rounded-2xl overflow-hidden border border-[#d9ccba] shadow-sm bg-[#ede5da]';
+    'relative w-full aspect-[4/5] sm:aspect-[3/4] max-h-[580px] rounded-2xl overflow-hidden border border-[#d5dfd3] shadow-sm bg-[#edf1eb]';
   let imgClass = `relative z-10 w-full h-full object-cover ${positionClass}`;
 
   if (effectiveFit === 'contain') {
     containerClass =
-      'relative w-full min-h-[300px] max-h-[580px] rounded-2xl overflow-hidden border border-[#d9ccba] shadow-sm bg-[#2d2217]/5 flex items-center justify-center p-2';
+      'relative w-full min-h-[300px] max-h-[580px] rounded-2xl overflow-hidden border border-[#d5dfd3] shadow-sm bg-[#162019]/5 flex items-center justify-center p-2';
     imgClass = 'relative z-10 max-h-[560px] w-auto max-w-full object-contain rounded-xl';
   } else if (effectiveAspect === 'portrait') {
     containerClass =
-      'relative w-full aspect-[4/5] sm:aspect-[3/4] max-h-[580px] rounded-2xl overflow-hidden border border-[#d9ccba] shadow-sm bg-[#ede5da]';
+      'relative w-full aspect-[4/5] sm:aspect-[3/4] max-h-[580px] rounded-2xl overflow-hidden border border-[#d5dfd3] shadow-sm bg-[#edf1eb]';
     imgClass = `relative z-10 w-full h-full object-cover ${positionClass}`;
   } else if (effectiveAspect === 'landscape') {
     containerClass =
-      'relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden border border-[#d9ccba] shadow-sm bg-[#ede5da]';
+      'relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden border border-[#d5dfd3] shadow-sm bg-[#edf1eb]';
     imgClass = `relative z-10 w-full h-full object-cover ${positionClass}`;
   } else if (effectiveAspect === 'square') {
     containerClass =
-      'relative w-full aspect-square max-h-[500px] rounded-2xl overflow-hidden border border-[#d9ccba] shadow-sm bg-[#ede5da]';
+      'relative w-full aspect-square max-h-[500px] rounded-2xl overflow-hidden border border-[#d5dfd3] shadow-sm bg-[#edf1eb]';
     imgClass = `relative z-10 w-full h-full object-cover ${positionClass}`;
   } else {
     containerClass = isPortrait
-      ? 'relative w-full aspect-[4/5] sm:aspect-[3/4] max-h-[580px] rounded-2xl overflow-hidden border border-[#d9ccba] shadow-sm bg-[#ede5da]'
-      : 'relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden border border-[#d9ccba] shadow-sm bg-[#ede5da]';
+      ? 'relative w-full aspect-[4/5] sm:aspect-[3/4] max-h-[580px] rounded-2xl overflow-hidden border border-[#d5dfd3] shadow-sm bg-[#edf1eb]'
+      : 'relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden border border-[#d5dfd3] shadow-sm bg-[#edf1eb]';
     imgClass = `relative z-10 w-full h-full object-cover ${positionClass}`;
   }
 
@@ -200,9 +200,9 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
   };
 
   return (
-    <div className="min-h-screen bg-[#f5f1eb] py-6 sm:py-12 px-3 sm:px-6 flex flex-col items-center justify-start relative overflow-x-hidden selection:bg-[#c49a45]/20 selection:text-[#5a421b]">
+    <div className="min-h-screen bg-[#f4f6f3] py-6 sm:py-12 px-3 sm:px-6 flex flex-col items-center justify-start relative overflow-x-hidden selection:bg-[#23533f]/15 selection:text-[#23533f]">
       <div
-        className="fixed inset-0 pointer-events-none opacity-40 bg-[radial-gradient(#e3d7c7_1px,transparent_1px)] [background-size:16px_16px]"
+        className="fixed inset-0 pointer-events-none opacity-45 bg-[radial-gradient(#d4dfd2_1px,transparent_1px)] [background-size:16px_16px]"
         aria-hidden="true"
       />
 
@@ -216,10 +216,10 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
             window.location.href = '/admin';
           }
         }}
-        className="fixed top-3.5 right-3.5 sm:top-4 sm:right-4 z-40 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#fffdf9]/90 hover:bg-white text-[#735e49] hover:text-[#2b221a] text-xs font-medium border border-[#d8c7b4] shadow-xs backdrop-blur-xs transition-all cursor-pointer hover:shadow-sm"
+        className="fixed top-3.5 right-3.5 sm:top-4 sm:right-4 z-40 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#fbfcfa]/90 hover:bg-white text-[#45574a] hover:text-[#162019] text-xs font-medium border border-[#d5dfd3] shadow-xs backdrop-blur-xs transition-all cursor-pointer hover:shadow-sm"
         title="Restricted Administrator Access"
       >
-        <Lock className="w-3.5 h-3.5 text-[#8e6c31]" />
+        <Lock className="w-3.5 h-3.5 text-[#23533f]" />
         <span className="text-[11px] font-semibold tracking-wide">Admin Access</span>
       </button>
 
@@ -241,33 +241,33 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
               transition={{ delay: 0.2 }}
               className="mb-6 flex flex-col items-center text-center px-4"
             >
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#ede5da] border border-[#d9cdbd] text-[#715f48] text-xs uppercase tracking-widest font-medium shadow-xs">
-                <Sparkles className="w-3.5 h-3.5 text-[#b38b4d] animate-pulse" />
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#e3ede6] border border-[#c3d6c8] text-[#23533f] text-xs uppercase tracking-widest font-semibold shadow-xs">
+                <Sparkles className="w-3.5 h-3.5 text-[#23533f] animate-pulse" />
                 <span>Special Invitation</span>
               </div>
-              <h1 className="mt-3 font-serif text-2xl sm:text-3xl text-[#3d332a] font-normal tracking-wide">
+              <h1 className="mt-3 font-serif text-3xl sm:text-4xl text-[#162019] font-normal tracking-wide">
                 {guest?.name
                   ? `An Invitation For You — ${guest.name}`
                   : 'An Invitation For You'}
               </h1>
-              <p className="text-xs text-[#8c7a65] mt-1 tracking-wider uppercase">
+              <p className="text-xs text-[#66786b] mt-1 tracking-widest uppercase font-medium">
                 {event.hostNames}
               </p>
             </motion.div>
 
-            <div className="relative w-full max-w-[390px] sm:max-w-[430px] aspect-[1.38/1] rounded-2xl bg-gradient-to-b from-[#fbf8f3] via-[#f5ede0] to-[#ecdcc8] shadow-[0_20px_50px_-15px_rgba(87,67,46,0.35),0_0_0_1px_rgba(209,191,168,0.6)] p-3 preserve-3d overflow-hidden border border-[#dfd0be]">
-              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-[#fffcf7] via-transparent to-transparent opacity-70 pointer-events-none" />
+            <div className="relative w-full max-w-[390px] sm:max-w-[430px] aspect-[1.38/1] rounded-2xl bg-gradient-to-b from-[#fbfcfa] via-[#f0f4ee] to-[#e4ebe1] shadow-[0_20px_50px_-15px_rgba(22,32,25,0.22),0_0_0_1px_rgba(195,214,200,0.7)] p-3 preserve-3d overflow-hidden border border-[#cfdcd0]">
+              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-white via-transparent to-transparent opacity-70 pointer-events-none" />
 
-              <div className="w-full h-full rounded-xl border border-dashed border-[#c8b397] relative flex flex-col items-center justify-center p-6 text-center overflow-hidden">
-                <div className="absolute top-2 left-2 text-[#cbb89f] text-xs select-none">✦</div>
-                <div className="absolute top-2 right-2 text-[#cbb89f] text-xs select-none">✦</div>
-                <div className="absolute bottom-2 left-2 text-[#cbb89f] text-xs select-none">✦</div>
-                <div className="absolute bottom-2 right-2 text-[#cbb89f] text-xs select-none">✦</div>
+              <div className="w-full h-full rounded-xl border border-dashed border-[#b7cbb9] relative flex flex-col items-center justify-center p-6 text-center overflow-hidden">
+                <div className="absolute top-2 left-2 text-[#9eb7a2] text-xs select-none">✦</div>
+                <div className="absolute top-2 right-2 text-[#9eb7a2] text-xs select-none">✦</div>
+                <div className="absolute bottom-2 left-2 text-[#9eb7a2] text-xs select-none">✦</div>
+                <div className="absolute bottom-2 right-2 text-[#9eb7a2] text-xs select-none">✦</div>
 
                 <div className="absolute inset-0 pointer-events-none opacity-20">
                   <svg className="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 100">
-                    <line x1="0" y1="100" x2="50" y2="45" stroke="#7a5d3b" strokeWidth="0.8" />
-                    <line x1="100" y1="100" x2="50" y2="45" stroke="#7a5d3b" strokeWidth="0.8" />
+                    <line x1="0" y1="100" x2="50" y2="45" stroke="#52705a" strokeWidth="0.8" />
+                    <line x1="100" y1="100" x2="50" y2="45" stroke="#52705a" strokeWidth="0.8" />
                   </svg>
                 </div>
 
@@ -282,13 +282,13 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                       : { rotateX: 0 }
                   }
                 >
-                  <div className="w-full h-full bg-gradient-to-b from-[#ebe1d1] to-[#ded0bc] shadow-md border-b border-[#c4b39b] [clip-path:polygon(0_0,100%_0,50%_100%)] flex items-end justify-center pb-2">
-                    <div className="w-2 h-2 rounded-full bg-[#c8b399] opacity-40 mb-1" />
+                  <div className="w-full h-full bg-gradient-to-b from-[#e6ede4] to-[#d6e1d4] shadow-md border-b border-[#b7cbb9] [clip-path:polygon(0_0,100%_0,50%_100%)] flex items-end justify-center pb-2">
+                    <div className="w-2 h-2 rounded-full bg-[#9eb7a2] opacity-50 mb-1" />
                   </div>
                 </motion.div>
 
                 <motion.div
-                  className="absolute inset-x-6 top-8 bottom-6 bg-[#fffefb] rounded-lg shadow-inner border border-[#ebdcc8] p-4 flex flex-col items-center justify-center z-10"
+                  className="absolute inset-x-6 top-8 bottom-6 bg-[#fbfcfa] rounded-lg shadow-inner border border-[#dce5dd] p-4 flex flex-col items-center justify-center z-10"
                   animate={
                     envelopeState === 'unfolding'
                       ? {
@@ -300,10 +300,10 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                       : { y: 0, opacity: 0.85 }
                   }
                 >
-                  <p className="font-serif text-lg text-[#5a4837] italic">
+                  <p className="font-serif text-lg text-[#2a3b2e] italic">
                     {event.celebrationType}
                   </p>
-                  <p className="text-xs text-[#a08b73] tracking-widest uppercase mt-1">
+                  <p className="text-xs text-[#66786b] tracking-widest uppercase mt-1">
                     {formattedDate}
                   </p>
                 </motion.div>
@@ -324,13 +324,13 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                         }
                   }
                 >
-                  <div className="w-20 h-20 rounded-full bg-gradient-to-br from-[#aa2e25] via-[#871d18] to-[#5e120e] shadow-[0_8px_20px_rgba(110,21,15,0.45),inset_0_2px_4px_rgba(255,160,150,0.5),inset_0_-3px_6px_rgba(0,0,0,0.45)] border-2 border-[#b8382f] flex items-center justify-center p-1 relative">
-                    <div className="absolute -top-1.5 left-5 w-4 h-3 rounded-full bg-[#871d18] shadow-xs opacity-90" />
-                    <div className="absolute -bottom-1.5 right-4 w-5 h-4 rounded-full bg-[#6a1510] shadow-xs opacity-90" />
-                    <div className="absolute top-4 -right-1 w-3 h-4 rounded-full bg-[#8e201b] shadow-xs opacity-90" />
+                  <div className="w-20 h-20 rounded-full bg-gradient-to-br from-[#285e47] via-[#1d4735] to-[#122e22] shadow-[0_8px_20px_rgba(18,46,34,0.45),inset_0_2px_4px_rgba(183,217,196,0.4),inset_0_-3px_6px_rgba(0,0,0,0.45)] border-2 border-[#357458] flex items-center justify-center p-1 relative">
+                    <div className="absolute -top-1.5 left-5 w-4 h-3 rounded-full bg-[#1d4735] shadow-xs opacity-90" />
+                    <div className="absolute -bottom-1.5 right-4 w-5 h-4 rounded-full bg-[#163829] shadow-xs opacity-90" />
+                    <div className="absolute top-4 -right-1 w-3 h-4 rounded-full bg-[#23533f] shadow-xs opacity-90" />
 
-                    <div className="w-14 h-14 rounded-full border border-dashed border-[#f4b8b4]/40 flex flex-col items-center justify-center shadow-inner">
-                      <span className="font-serif font-bold text-xl text-[#ffdeda] tracking-widest drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">
+                    <div className="w-14 h-14 rounded-full border border-dashed border-[#c8dfd0]/40 flex flex-col items-center justify-center shadow-inner">
+                      <span className="font-serif font-bold text-xl text-[#f0f5f1] tracking-widest drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">
                         {event.hostNames
                           .split('&')[0]
                           ?.trim()
@@ -341,15 +341,15 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                           ?.trim()
                           ?.charAt(0) || 'M'}
                       </span>
-                      <span className="text-[8px] text-[#fcd8d5] uppercase tracking-wider -mt-0.5">
+                      <span className="text-[8px] text-[#d3e5d8] uppercase tracking-wider -mt-0.5">
                         SEALED
                       </span>
                     </div>
                   </div>
                 </motion.div>
 
-                <div className="relative z-30 mt-4 text-[#7c6952] flex items-center gap-1.5 text-xs font-medium tracking-wide">
-                  <Sparkles className="w-3.5 h-3.5 text-[#b38b4d]" />
+                <div className="relative z-30 mt-4 text-[#45574a] flex items-center gap-1.5 text-xs font-medium tracking-wide">
+                  <Sparkles className="w-3.5 h-3.5 text-[#23533f]" />
                   <span>
                     {envelopeState === 'unfolding'
                       ? 'Unfolding Invitation...'
@@ -365,7 +365,7 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
               animate={{ opacity: 1 }}
               transition={{ delay: 0.6 }}
               onClick={handleInstantOpen}
-              className="mt-6 text-xs text-[#8f7e6b] hover:text-[#524436] underline underline-offset-4 tracking-wider transition-colors cursor-pointer py-1 px-3"
+              className="mt-6 text-xs text-[#66786b] hover:text-[#162019] underline underline-offset-4 tracking-wider transition-colors cursor-pointer py-1 px-3"
             >
               Open Immediately without animation
             </motion.button>
@@ -379,9 +379,9 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
             className="w-full max-w-xl mx-auto flex flex-col items-center"
             id="public-invitation-main"
           >
-            <div className="w-full bg-[#faf8f5] rounded-3xl shadow-[0_25px_60px_-15px_rgba(65,50,35,0.18),0_0_0_1px_rgba(215,199,178,0.6)] border border-[#ded0be] overflow-hidden relative">
+            <div className="w-full bg-[#fbfcfa] rounded-3xl shadow-[0_25px_60px_-15px_rgba(22,32,25,0.14),0_0_0_1px_rgba(213,223,211,0.75)] border border-[#d5dfd3] overflow-hidden relative">
               <div className="pt-8 pb-4 px-6 sm:px-10 flex flex-col items-center text-center">
-                <div className="w-12 h-12 rounded-full bg-[#f1e9dd] border border-[#d9ccba] flex items-center justify-center text-[#9c783e] mb-4 shadow-xs">
+                <div className="w-12 h-12 rounded-full bg-[#e3ede6] border border-[#c3d6c8] flex items-center justify-center text-[#23533f] mb-4 shadow-xs">
                   <svg
                     className="w-6 h-6"
                     viewBox="0 0 24 24"
@@ -396,27 +396,27 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                   </svg>
                 </div>
 
-                <span className="text-xs uppercase tracking-[0.25em] text-[#8e7b65] font-semibold">
+                <span className="text-xs uppercase tracking-[0.25em] text-[#52705a] font-semibold">
                   {event.celebrationType || 'Formal Invitation'}
                 </span>
 
-                <h1 className="font-serif text-3xl sm:text-5xl text-[#2d251e] tracking-tight font-normal mt-3 leading-tight">
+                <h1 className="font-serif text-4xl sm:text-5xl text-[#162019] tracking-tight font-normal mt-3 leading-tight">
                   {event.hostNames}
                 </h1>
 
                 <div className="flex items-center justify-center gap-3 my-4 w-full max-w-[200px]">
-                  <div className="h-[1px] bg-gradient-to-r from-transparent via-[#c49a45] to-transparent flex-1" />
-                  <span className="text-[#b3883b] text-xs">✦</span>
-                  <div className="h-[1px] bg-gradient-to-r from-transparent via-[#c49a45] to-transparent flex-1" />
+                  <div className="h-[1px] bg-gradient-to-r from-transparent via-[#7a9c84] to-transparent flex-1" />
+                  <span className="text-[#23533f] text-xs">✦</span>
+                  <div className="h-[1px] bg-gradient-to-r from-transparent via-[#7a9c84] to-transparent flex-1" />
                 </div>
 
                 {event.title && (
-                  <h2 className="font-serif text-xl sm:text-2xl text-[#534335] italic font-normal">
+                  <h2 className="font-serif text-xl sm:text-2xl text-[#35473a] italic font-normal">
                     {event.title}
                   </h2>
                 )}
 
-                <div className="mt-5 max-w-md text-[#665646] text-sm sm:text-base leading-relaxed font-light px-2">
+                <div className="mt-5 max-w-md text-[#45574a] text-sm sm:text-base leading-relaxed font-light px-2">
                   {event.invitationMessage}
                 </div>
               </div>
@@ -434,8 +434,8 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                     />
 
                     {!photoLoaded && (
-                      <div className="absolute inset-0 flex items-center justify-center bg-[#ede5da] animate-pulse z-10">
-                        <span className="text-xs text-[#998774] font-serif italic">
+                      <div className="absolute inset-0 flex items-center justify-center bg-[#edf1eb] animate-pulse z-10">
+                        <span className="text-xs text-[#66786b] font-serif italic">
                           Loading photo portrait...
                         </span>
                       </div>
@@ -462,72 +462,72 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                         e.stopPropagation();
                         setShowLightbox(true);
                       }}
-                      className="absolute bottom-3 right-3 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#1b140e]/75 hover:bg-[#1b140e]/90 text-white text-[11px] font-medium backdrop-blur-md transition-all shadow-md cursor-pointer group-hover:scale-105"
+                      className="absolute bottom-3 right-3 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#162019]/75 hover:bg-[#162019]/90 text-white text-[11px] font-medium backdrop-blur-md transition-all shadow-md cursor-pointer group-hover:scale-105"
                       title="View full high-resolution photo"
                     >
-                      <Maximize2 className="w-3.5 h-3.5 text-[#e6caa2]" />
+                      <Maximize2 className="w-3.5 h-3.5 text-[#b7d9c4]" />
                       <span>Full Photo</span>
                     </button>
                   </div>
                 </div>
               )}
 
-              <div className="px-6 sm:px-10 py-6 border-t border-[#ece1d3] mt-4 bg-[#f8f5ef]/80">
+              <div className="px-6 sm:px-10 py-6 border-t border-[#dce5dd] mt-4 bg-[#f4f6f3]/80">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 text-left">
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-xl bg-[#ede4d6] text-[#8c6f3d] flex items-center justify-center shrink-0 shadow-2xs border border-[#ddd0be]">
+                    <div className="w-10 h-10 rounded-xl bg-[#e3ede6] text-[#23533f] flex items-center justify-center shrink-0 shadow-2xs border border-[#c3d6c8]">
                       <Calendar className="w-5 h-5" />
                     </div>
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-[#8e7b65]">
+                      <p className="text-xs font-semibold uppercase tracking-wider text-[#66786b]">
                         Date & Time
                       </p>
-                      <p className="text-sm sm:text-base font-serif font-medium text-[#2d251e] mt-0.5">
+                      <p className="text-sm sm:text-base font-serif font-medium text-[#162019] mt-0.5">
                         {formattedDate}
                       </p>
-                      <p className="text-xs text-[#6e5d4d] flex items-center gap-1 mt-0.5">
-                        <Clock className="w-3.5 h-3.5 text-[#9c783e]" />
+                      <p className="text-xs text-[#45574a] flex items-center gap-1 mt-0.5">
+                        <Clock className="w-3.5 h-3.5 text-[#23533f]" />
                         <span>{event.time}</span>
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-xl bg-[#ede4d6] text-[#8c6f3d] flex items-center justify-center shrink-0 shadow-2xs border border-[#ddd0be]">
+                    <div className="w-10 h-10 rounded-xl bg-[#e3ede6] text-[#23533f] flex items-center justify-center shrink-0 shadow-2xs border border-[#c3d6c8]">
                       <MapPin className="w-5 h-5" />
                     </div>
                     <div className="flex-1">
-                      <p className="text-xs font-semibold uppercase tracking-wider text-[#8e7b65]">
+                      <p className="text-xs font-semibold uppercase tracking-wider text-[#66786b]">
                         Celebration Venue
                       </p>
-                      <p className="text-sm sm:text-base font-serif font-medium text-[#2d251e] mt-0.5">
+                      <p className="text-sm sm:text-base font-serif font-medium text-[#162019] mt-0.5">
                         {event.venueName}
                       </p>
-                      <p className="text-xs text-[#6e5d4d] mt-0.5 leading-relaxed line-clamp-2">
+                      <p className="text-xs text-[#45574a] mt-0.5 leading-relaxed line-clamp-2">
                         {event.venueAddress}
                       </p>
                     </div>
                   </div>
                 </div>
 
-                <div className="mt-5 pt-4 border-t border-[#ebdcc9] flex flex-wrap items-center justify-between gap-3">
+                <div className="mt-5 pt-4 border-t border-[#dce5dd] flex flex-wrap items-center justify-between gap-3">
                   <a
                     href={mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#ede4d6] hover:bg-[#e4d9c8] text-[#4d3d2c] text-xs font-semibold tracking-wide transition-all shadow-2xs border border-[#dacbb8]"
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#e4ebe2] hover:bg-[#d6e1d4] text-[#1c2e22] text-xs font-semibold tracking-wide transition-all shadow-2xs border border-[#c8d6c9]"
                     id="btn-view-location"
                   >
-                    <MapPin className="w-3.5 h-3.5 text-[#9c783e]" />
+                    <MapPin className="w-3.5 h-3.5 text-[#23533f]" />
                     <span>View Location on Google Maps</span>
-                    <ExternalLink className="w-3 h-3 text-[#9c783e]" />
+                    <ExternalLink className="w-3 h-3 text-[#23533f]" />
                   </a>
 
                   <a
                     href={makeCalendarUrl()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3 py-2 text-xs text-[#7d6852] hover:text-[#3d3124] transition-colors"
+                    className="inline-flex items-center gap-1.5 px-3 py-2 text-xs text-[#5c6e61] hover:text-[#162019] transition-colors"
                   >
                     <Calendar className="w-3.5 h-3.5" />
                     <span>Add to Calendar</span>
@@ -535,23 +535,23 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                 </div>
 
                 {event.rsvpDeadline && (
-                  <p className="text-center text-xs text-[#8c7a65] mt-4 italic font-serif">
+                  <p className="text-center text-xs text-[#66786b] mt-4 italic font-serif">
                     Kindly reply by {event.rsvpDeadline}
                   </p>
                 )}
               </div>
 
-              <div className="p-6 sm:p-10 bg-[#f4eee4] border-t border-[#e5d8c6]" id="rsvp-section">
+              <div className="p-6 sm:p-10 bg-[#eef2ec] border-t border-[#d5dfd3]" id="rsvp-section">
                 <div className="text-center mb-6">
-                  <span className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#8c7456]">
+                  <span className="text-[11px] uppercase tracking-[0.2em] font-semibold text-[#52705a]">
                     Response Form
                   </span>
-                  <h3 className="font-serif text-2xl sm:text-3xl text-[#2b221a] font-normal mt-1">
+                  <h3 className="font-serif text-2xl sm:text-3xl text-[#162019] font-normal mt-1">
                     Will You Join Us?
                   </h3>
                   {guest?.name && (
-                    <p className="text-xs text-[#6e5a45] mt-1">
-                      Reserved for <strong className="text-[#3b2e21]">{guest.name}</strong>
+                    <p className="text-xs text-[#45574a] mt-1">
+                      Reserved for <strong className="text-[#162019]">{guest.name}</strong>
                     </p>
                   )}
                 </div>
@@ -560,12 +560,12 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                   <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    className="bg-[#fffefc] rounded-2xl p-6 border border-[#dfd2c0] shadow-sm text-center"
+                    className="bg-[#fbfcfa] rounded-2xl p-6 border border-[#d5dfd3] shadow-sm text-center"
                   >
                     <div
                       className={`w-12 h-12 rounded-full mx-auto flex items-center justify-center mb-3 ${
                         guest.status === 'attending'
-                          ? 'bg-emerald-100 text-emerald-800 border border-emerald-300'
+                          ? 'bg-[#e3ede6] text-[#23533f] border border-[#b7d1bf]'
                           : 'bg-neutral-100 text-neutral-700 border border-neutral-300'
                       }`}
                     >
@@ -576,34 +576,34 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                       )}
                     </div>
 
-                    <h4 className="font-serif text-xl text-[#2b221a]">
+                    <h4 className="font-serif text-xl text-[#162019]">
                       {guest.status === 'attending'
                         ? 'Response Confirmed: Joyfully Attending!'
                         : 'Response Confirmed: Regretfully Declines'}
                     </h4>
 
                     {guest.status === 'attending' && (
-                      <p className="text-sm text-[#665440] mt-1.5 font-medium">
+                      <p className="text-sm text-[#45574a] mt-1.5 font-medium">
                         {guest.attendingCount} {guest.attendingCount === 1 ? 'Guest' : 'Guests'} Reserved
                       </p>
                     )}
 
                     {guest.dietaryPreferences && (
-                      <p className="text-xs text-[#7a6752] mt-2 italic">
+                      <p className="text-xs text-[#66786b] mt-2 italic">
                         Dietary note: "{guest.dietaryPreferences}"
                       </p>
                     )}
                     {guest.notes && (
-                      <p className="text-xs text-[#7a6752] mt-1 italic">
+                      <p className="text-xs text-[#66786b] mt-1 italic">
                         Message to host: "{guest.notes}"
                       </p>
                     )}
 
-                    <div className="mt-5 pt-4 border-t border-[#ede2d2] flex justify-center">
+                    <div className="mt-5 pt-4 border-t border-[#dce5dd] flex justify-center">
                       <button
                         type="button"
                         onClick={() => setIsEditingRsvp(true)}
-                        className="text-xs font-semibold text-[#8c6f3d] hover:text-[#5c4724] underline underline-offset-4 tracking-wide cursor-pointer py-1 px-3"
+                        className="text-xs font-semibold text-[#23533f] hover:text-[#1a4030] underline underline-offset-4 tracking-wide cursor-pointer py-1 px-3"
                         id="btn-edit-rsvp"
                       >
                         Change or Update Your Response
@@ -619,9 +619,9 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                     )}
 
                     {!guest && (
-                      <div className="space-y-3 bg-[#fcfbfa] p-4 rounded-2xl border border-[#ded0be]">
+                      <div className="space-y-3 bg-[#fbfcfa] p-4 rounded-2xl border border-[#d5dfd3]">
                         <div>
-                          <label className="block text-xs font-semibold uppercase tracking-wider text-[#6b5844] mb-1">
+                          <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                             Your Full Name *
                           </label>
                           <input
@@ -630,11 +630,11 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                             value={guestName}
                             onChange={(e) => setGuestName(e.target.value)}
                             placeholder="e.g. Eleanor Parker"
-                            className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#d6c7b5] text-sm text-[#2e261f] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                            className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
                           />
                         </div>
                         <div>
-                          <label className="block text-xs font-semibold uppercase tracking-wider text-[#6b5844] mb-1">
+                          <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                             Mobile Number (Optional)
                           </label>
                           <input
@@ -642,7 +642,7 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                             value={mobileNumber}
                             onChange={(e) => setMobileNumber(e.target.value)}
                             placeholder="e.g. +1 555-0199"
-                            className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#d6c7b5] text-sm text-[#2e261f] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                            className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
                           />
                         </div>
                       </div>
@@ -658,8 +658,8 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                         }}
                         className={`py-3.5 px-4 rounded-2xl text-sm font-semibold tracking-wide flex items-center justify-center gap-2 border-2 transition-all cursor-pointer ${
                           rsvpStatus === 'attending'
-                            ? 'bg-[#295135] text-white border-[#295135] shadow-md shadow-[#295135]/20 scale-[1.01]'
-                            : 'bg-white hover:bg-[#fbf9f6] text-[#334637] border-[#c7dacb]'
+                            ? 'bg-[#23533f] text-white border-[#23533f] shadow-md shadow-[#23533f]/20 scale-[1.01]'
+                            : 'bg-white hover:bg-[#f4f6f3] text-[#2a3b2e] border-[#c3d6c8]'
                         }`}
                       >
                         <Check className="w-4 h-4 stroke-[2.5]" />
@@ -675,8 +675,8 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                         }}
                         className={`py-3.5 px-4 rounded-2xl text-sm font-semibold tracking-wide flex items-center justify-center gap-2 border-2 transition-all cursor-pointer ${
                           rsvpStatus === 'declined'
-                            ? 'bg-[#5c5044] text-white border-[#5c5044] shadow-md shadow-[#5c5044]/20 scale-[1.01]'
-                            : 'bg-white hover:bg-[#fbf9f6] text-[#695b4e] border-[#d8cdbf]'
+                            ? 'bg-[#455249] text-white border-[#455249] shadow-md shadow-[#455249]/20 scale-[1.01]'
+                            : 'bg-white hover:bg-[#f4f6f3] text-[#55645a] border-[#d0dad2]'
                         }`}
                       >
                         <X className="w-4 h-4 stroke-[2.5]" />
@@ -693,14 +693,14 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                           transition={{ duration: 0.3 }}
                           className="space-y-4 pt-2 overflow-hidden"
                         >
-                          <div className="bg-white p-4 rounded-2xl border border-[#ded0be] flex items-center justify-between">
+                          <div className="bg-white p-4 rounded-2xl border border-[#d5dfd3] flex items-center justify-between">
                             <div className="flex items-center gap-2.5">
-                              <Users className="w-5 h-5 text-[#9c783e]" />
+                              <Users className="w-5 h-5 text-[#23533f]" />
                               <div>
-                                <p className="text-xs font-semibold uppercase tracking-wider text-[#695845]">
+                                <p className="text-xs font-semibold uppercase tracking-wider text-[#45574a]">
                                   Number of Guests Attending
                                 </p>
-                                <p className="text-xs text-[#8c7965]">
+                                <p className="text-xs text-[#66786b]">
                                   {maxAllowed ? `Allocated party up to ${maxAllowed}` : 'Including yourself'}
                                 </p>
                               </div>
@@ -712,11 +712,11 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                                 id="btn-guest-decrease"
                                 onClick={() => setAttendingCount((prev) => Math.max(1, prev - 1))}
                                 disabled={attendingCount <= 1}
-                                className="w-9 h-9 rounded-xl bg-[#f5ede2] text-[#4d3d2c] disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#ede2d2] flex items-center justify-center font-bold text-lg cursor-pointer transition-colors border border-[#d9ccbc]"
+                                className="w-9 h-9 rounded-xl bg-[#e4ebe2] text-[#1c2e22] disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#d6e1d4] flex items-center justify-center font-bold text-lg cursor-pointer transition-colors border border-[#c8d6c9]"
                               >
                                 −
                               </button>
-                              <span className="w-7 text-center font-serif text-xl font-bold text-[#2d251e]">
+                              <span className="w-7 text-center font-serif text-xl font-bold text-[#162019]">
                                 {attendingCount}
                               </span>
                               <button
@@ -726,7 +726,7 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                                   setAttendingCount((prev) => Math.min(maxAllowed, prev + 1))
                                 }
                                 disabled={attendingCount >= maxAllowed}
-                                className="w-9 h-9 rounded-xl bg-[#f5ede2] text-[#4d3d2c] disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#ede2d2] flex items-center justify-center font-bold text-lg cursor-pointer transition-colors border border-[#d9ccbc]"
+                                className="w-9 h-9 rounded-xl bg-[#e4ebe2] text-[#1c2e22] disabled:opacity-30 disabled:cursor-not-allowed hover:bg-[#d6e1d4] flex items-center justify-center font-bold text-lg cursor-pointer transition-colors border border-[#c8d6c9]"
                               >
                                 +
                               </button>
@@ -734,7 +734,7 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                           </div>
 
                           <div>
-                            <label className="block text-xs font-semibold uppercase tracking-wider text-[#6b5844] mb-1">
+                            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                               Dietary Preferences & Allergies
                             </label>
                             <input
@@ -742,12 +742,12 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                               value={dietary}
                               onChange={(e) => setDietary(e.target.value)}
                               placeholder="e.g. Vegetarian, Gluten-free, Nut allergy"
-                              className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#d6c7b5] text-sm text-[#2e261f] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                              className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
                             />
                           </div>
 
                           <div>
-                            <label className="block text-xs font-semibold uppercase tracking-wider text-[#6b5844] mb-1">
+                            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                               Message for the Hosts (Optional)
                             </label>
                             <textarea
@@ -755,7 +755,7 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                               value={notes}
                               onChange={(e) => setNotes(e.target.value)}
                               placeholder="Share your warm wishes or congratulations..."
-                              className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#d6c7b5] text-sm text-[#2e261f] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d] resize-none"
+                              className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f] resize-none"
                             />
                           </div>
                         </motion.div>
@@ -767,7 +767,7 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                         type="submit"
                         id="btn-submit-rsvp"
                         disabled={!rsvpStatus || isSubmitting}
-                        className="flex-1 py-3.5 px-6 rounded-2xl bg-[#9c783e] hover:bg-[#856531] text-white font-semibold text-sm tracking-wide shadow-md shadow-[#9c783e]/25 disabled:opacity-50 disabled:cursor-not-allowed transition-all cursor-pointer flex items-center justify-center gap-2"
+                        className="flex-1 py-3.5 px-6 rounded-2xl bg-[#23533f] hover:bg-[#1a4030] text-white font-semibold text-sm tracking-wide shadow-md shadow-[#23533f]/25 disabled:opacity-50 disabled:cursor-not-allowed transition-all cursor-pointer flex items-center justify-center gap-2"
                       >
                         {isSubmitting ? (
                           <>
@@ -786,7 +786,7 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                         <button
                           type="button"
                           onClick={() => setIsEditingRsvp(false)}
-                          className="py-3.5 px-4 rounded-2xl bg-[#e8decf] text-[#594837] text-xs font-semibold hover:bg-[#dfd3c2] transition-colors"
+                          className="py-3.5 px-4 rounded-2xl bg-[#e4ebe2] text-[#2a3b2e] text-xs font-semibold hover:bg-[#d6e1d4] transition-colors cursor-pointer"
                         >
                           Cancel
                         </button>
@@ -797,8 +797,8 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
               </div>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-[#e2d5c3]/70 flex flex-col sm:flex-row items-center justify-between text-xs text-[#8c7762] gap-3 mb-4">
-              <p className="font-serif italic text-sm text-[#7a6652] text-center sm:text-left">
+            <div className="mt-8 pt-6 border-t border-[#d5dfd3]/80 flex flex-col sm:flex-row items-center justify-between text-xs text-[#66786b] gap-3 mb-4">
+              <p className="font-serif italic text-sm text-[#5c6e61] text-center sm:text-left">
                 With love and warmest regards, {event.hostNames}
               </p>
               <button
@@ -811,9 +811,9 @@ export const EnvelopeInvitation: React.FC<EnvelopeInvitationProps> = ({
                     window.location.href = '/admin';
                   }
                 }}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[#85715d] hover:text-[#382b1d] hover:bg-[#eae0cb]/60 transition-colors text-[11px] font-medium cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[#5c6e61] hover:text-[#162019] hover:bg-[#e4ebe2]/70 transition-colors text-[11px] font-medium cursor-pointer"
               >
-                <Lock className="w-3 h-3 text-[#8e6c31]" />
+                <Lock className="w-3 h-3 text-[#23533f]" />
                 <span>Admin Login</span>
               </button>
             </div>
