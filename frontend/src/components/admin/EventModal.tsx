@@ -216,21 +216,21 @@ export const EventModal: React.FC<EventModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/50 backdrop-blur-xs overflow-y-auto">
-      <div className="w-full max-w-2xl bg-[#fffefc] rounded-3xl border border-[#ded0be] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col">
+      <div className="w-full max-w-2xl bg-[#fbfcfa] rounded-3xl border border-[#d5dfd3] shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col">
         {/* Modal Header */}
-        <div className="p-5 sm:px-8 border-b border-[#ebdcc9] bg-[#faf6ef] flex items-center justify-between shrink-0">
+        <div className="p-5 sm:px-8 border-b border-[#dce5dd] bg-[#f4f6f3] flex items-center justify-between shrink-0">
           <div>
-            <span className="text-[11px] font-bold uppercase tracking-widest text-[#8e6c31]">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-[#23533f]">
               Event Customizer
             </span>
-            <h2 className="font-serif text-2xl text-[#2d241c] font-normal">
+            <h2 className="font-serif text-2xl text-[#162019] font-normal">
               {eventToEdit ? 'Edit Event Details' : 'Create New Event'}
             </h2>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="w-9 h-9 rounded-full bg-[#ede4d6] hover:bg-[#e2d5c2] text-[#544331] flex items-center justify-center transition-colors cursor-pointer"
+            className="w-9 h-9 rounded-full bg-[#e4ebe2] hover:bg-[#d6e1d4] text-[#2a3b2e] flex items-center justify-center transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -248,7 +248,7 @@ export const EventModal: React.FC<EventModalProps> = ({
           {/* Basic Info: Title & Hosts */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 Celebration Title
               </label>
               <input
@@ -256,12 +256,12 @@ export const EventModal: React.FC<EventModalProps> = ({
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="e.g. Annual Gala & Celebration"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 Host / Couple Names *
               </label>
               <input
@@ -270,7 +270,7 @@ export const EventModal: React.FC<EventModalProps> = ({
                 value={hostNames}
                 onChange={(e) => setHostNames(e.target.value)}
                 placeholder="e.g. Alex & Sam"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
               />
             </div>
           </div>
@@ -278,11 +278,11 @@ export const EventModal: React.FC<EventModalProps> = ({
           {/* Slug & Celebration Type */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 Custom URL Slug (Direct Access)
               </label>
               <div className="relative flex items-center">
-                <span className="text-xs text-[#9b8976] bg-[#ede5da] px-2.5 py-2.5 rounded-l-xl border border-r-0 border-[#d6c7b5]">
+                <span className="text-xs text-[#5c6e61] bg-[#e4ebe2] px-2.5 py-2.5 rounded-l-xl border border-r-0 border-[#c2d0bf]">
                   /
                 </span>
                 <input
@@ -290,16 +290,16 @@ export const EventModal: React.FC<EventModalProps> = ({
                   value={slug}
                   onChange={(e) => setSlug(e.target.value)}
                   placeholder="e.g. alex-and-sam"
-                  className="w-full px-3.5 py-2.5 rounded-r-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                  className="w-full px-3.5 py-2.5 rounded-r-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
                 />
               </div>
-              <p className="text-[11px] text-[#998774] mt-1">
-                Shareable link: <span className="font-mono text-[#5b4a37]">/:slug</span>
+              <p className="text-[11px] text-[#66786b] mt-1">
+                Shareable link: <span className="font-mono text-[#23533f]">/:slug</span>
               </p>
             </div>
 
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 Celebration Type / Category
               </label>
               <input
@@ -307,7 +307,7 @@ export const EventModal: React.FC<EventModalProps> = ({
                 value={celebrationType}
                 onChange={(e) => setCelebrationType(e.target.value)}
                 placeholder="e.g. Wedding, Birthday Gala, Anniversary"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
               />
             </div>
           </div>
@@ -315,7 +315,7 @@ export const EventModal: React.FC<EventModalProps> = ({
           {/* Date, Time & RSVP Deadline */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 Event Date *
               </label>
               <input
@@ -323,12 +323,12 @@ export const EventModal: React.FC<EventModalProps> = ({
                 required
                 value={date}
                 onChange={(e) => setDate(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 Time
               </label>
               <input
@@ -336,19 +336,19 @@ export const EventModal: React.FC<EventModalProps> = ({
                 value={time}
                 onChange={(e) => setTime(e.target.value)}
                 placeholder="e.g. 4:30 PM PDT"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 RSVP Deadline
               </label>
               <input
                 type="date"
                 value={rsvpDeadline}
                 onChange={(e) => setRsvpDeadline(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
               />
             </div>
           </div>
@@ -356,7 +356,7 @@ export const EventModal: React.FC<EventModalProps> = ({
           {/* Venue Details */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 Venue Name
               </label>
               <input
@@ -364,12 +364,12 @@ export const EventModal: React.FC<EventModalProps> = ({
                 value={venueName}
                 onChange={(e) => setVenueName(e.target.value)}
                 placeholder="e.g. Rosewood Conservatory"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
                 Venue Full Address
               </label>
               <input
@@ -377,14 +377,14 @@ export const EventModal: React.FC<EventModalProps> = ({
                 value={venueAddress}
                 onChange={(e) => setVenueAddress(e.target.value)}
                 placeholder="e.g. 1420 Bellevue Way NE, Bellevue, WA"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f]"
               />
             </div>
           </div>
 
           {/* Invitation Message */}
           <div>
-            <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642] mb-1">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a] mb-1">
               Invitation Note / Letter to Guests
             </label>
             <textarea
@@ -392,24 +392,24 @@ export const EventModal: React.FC<EventModalProps> = ({
               value={invitationMessage}
               onChange={(e) => setInvitationMessage(e.target.value)}
               placeholder="Write a warm note to your guests..."
-              className="w-full px-3.5 py-2.5 rounded-xl bg-[#faf7f2] border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d] resize-none"
+              className="w-full px-3.5 py-2.5 rounded-xl bg-[#f4f6f3] border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f] resize-none"
             />
           </div>
 
           {/* High-Resolution Photo Uploader */}
-          <div className="p-4 rounded-2xl bg-[#faf7f2] border border-[#ded0be] space-y-3">
+          <div className="p-4 rounded-2xl bg-[#f4f6f3] border border-[#d5dfd3] space-y-3">
             <div className="flex items-center justify-between">
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#695642]">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-[#45574a]">
                 Event Photo / Portrait (Featured Card Image)
               </label>
               <div className="flex gap-1 text-xs">
                 <button
                   type="button"
                   onClick={() => setUploadTab('upload')}
-                  className={`px-2.5 py-1 rounded-lg font-medium transition-colors ${
+                  className={`px-2.5 py-1 rounded-lg font-medium transition-colors cursor-pointer ${
                     uploadTab === 'upload'
-                      ? 'bg-[#8e6c31] text-white'
-                      : 'bg-[#ebdcc8] text-[#5e4b37]'
+                      ? 'bg-[#23533f] text-white'
+                      : 'bg-[#e4ebe2] text-[#2a3b2e]'
                   }`}
                 >
                   File Upload
@@ -417,10 +417,10 @@ export const EventModal: React.FC<EventModalProps> = ({
                 <button
                   type="button"
                   onClick={() => setUploadTab('url')}
-                  className={`px-2.5 py-1 rounded-lg font-medium transition-colors ${
+                  className={`px-2.5 py-1 rounded-lg font-medium transition-colors cursor-pointer ${
                     uploadTab === 'url'
-                      ? 'bg-[#8e6c31] text-white'
-                      : 'bg-[#ebdcc8] text-[#5e4b37]'
+                      ? 'bg-[#23533f] text-white'
+                      : 'bg-[#e4ebe2] text-[#2a3b2e]'
                   }`}
                 >
                   Image URL
@@ -438,7 +438,7 @@ export const EventModal: React.FC<EventModalProps> = ({
                     handleFileUpload(e.dataTransfer.files[0]);
                   }
                 }}
-                className="border-2 border-dashed border-[#cbbbaa] hover:border-[#8e6c31] rounded-2xl p-6 text-center cursor-pointer transition-colors bg-white/70 flex flex-col items-center justify-center"
+                className="border-2 border-dashed border-[#b7cbb9] hover:border-[#23533f] rounded-2xl p-6 text-center cursor-pointer transition-colors bg-white/80 flex flex-col items-center justify-center"
               >
                 <input
                   ref={fileInputRef}
@@ -449,13 +449,13 @@ export const EventModal: React.FC<EventModalProps> = ({
                   }}
                   className="hidden"
                 />
-                <div className="w-10 h-10 rounded-full bg-[#f4ebdd] text-[#8e6c31] flex items-center justify-center mb-2">
+                <div className="w-10 h-10 rounded-full bg-[#e3ede6] text-[#23533f] flex items-center justify-center mb-2">
                   <Upload className="w-5 h-5" />
                 </div>
-                <p className="text-xs font-semibold text-[#4d3d2c]">
+                <p className="text-xs font-semibold text-[#162019]">
                   {isUploading ? 'Uploading High-Resolution Image...' : 'Click or Drag & Drop Photo Here'}
                 </p>
-                <p className="text-[11px] text-[#998774] mt-0.5">
+                <p className="text-[11px] text-[#66786b] mt-0.5">
                   Supports JPG, PNG, WebP up to 50MB
                 </p>
               </div>
@@ -478,20 +478,20 @@ export const EventModal: React.FC<EventModalProps> = ({
                       }
                     }}
                     placeholder="https://example.com/portrait.jpg or Google Drive share link"
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#d6c7b5] text-sm text-[#2d251d] focus:outline-hidden focus:ring-2 focus:ring-[#b38b4d]/40 focus:border-[#b38b4d] pr-9"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c2d0bf] text-sm text-[#162019] focus:outline-hidden focus:ring-2 focus:ring-[#23533f]/30 focus:border-[#23533f] pr-9"
                   />
-                  <LinkIcon className="w-4 h-4 text-[#9b8772] absolute right-3 top-3" />
+                  <LinkIcon className="w-4 h-4 text-[#7c9082] absolute right-3 top-3" />
                 </div>
-                <p className="text-[11px] text-[#8e7862] leading-normal">
-                  💡 Supports direct image URLs or Google Drive share links (e.g. <span className="font-mono text-[#544331]">drive.google.com/file/d/.../view</span>). Ensure Google Drive file permission is set to <strong>"Anyone with the link"</strong>.
+                <p className="text-[11px] text-[#5c6e61] leading-normal">
+                  💡 Supports direct image URLs or Google Drive share links (e.g. <span className="font-mono text-[#23533f]">drive.google.com/file/d/.../view</span>). Ensure Google Drive file permission is set to <strong>"Anyone with the link"</strong>.
                 </p>
               </div>
             )}
 
             {imageUrl && (
-              <div className="p-3.5 bg-[#fbf9f5] rounded-xl border border-[#e2d5c4] space-y-3">
+              <div className="p-3.5 bg-[#fbfcfa] rounded-xl border border-[#d5dfd3] space-y-3">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-[#3b2f23]">
+                  <span className="text-xs font-semibold text-[#162019]">
                     Photo Display & Framing
                   </span>
                   <button
@@ -505,13 +505,13 @@ export const EventModal: React.FC<EventModalProps> = ({
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
-                    <label className="block text-[11px] font-semibold text-[#665440] uppercase tracking-wider mb-1">
+                    <label className="block text-[11px] font-semibold text-[#45574a] uppercase tracking-wider mb-1">
                       Framing / Orientation
                     </label>
                     <select
                       value={imageAspect}
                       onChange={(e) => setImageAspect(e.target.value as any)}
-                      className="w-full px-2.5 py-1.5 rounded-lg bg-white border border-[#d6c7b5] text-xs text-[#2d251d] focus:outline-hidden focus:ring-1 focus:ring-[#8e6c31]"
+                      className="w-full px-2.5 py-1.5 rounded-lg bg-white border border-[#c2d0bf] text-xs text-[#162019] focus:outline-hidden focus:ring-1 focus:ring-[#23533f]"
                     >
                       <option value="auto">Auto / Smart Adaptive</option>
                       <option value="portrait">Portrait (4:5 - Best for couples)</option>
@@ -521,13 +521,13 @@ export const EventModal: React.FC<EventModalProps> = ({
                   </div>
 
                   <div>
-                    <label className="block text-[11px] font-semibold text-[#665440] uppercase tracking-wider mb-1">
+                    <label className="block text-[11px] font-semibold text-[#45574a] uppercase tracking-wider mb-1">
                       Focal Alignment (Faces)
                     </label>
                     <select
                       value={imagePosition}
                       onChange={(e) => setImagePosition(e.target.value as any)}
-                      className="w-full px-2.5 py-1.5 rounded-lg bg-white border border-[#d6c7b5] text-xs text-[#2d251d] focus:outline-hidden focus:ring-1 focus:ring-[#8e6c31]"
+                      className="w-full px-2.5 py-1.5 rounded-lg bg-white border border-[#c2d0bf] text-xs text-[#162019] focus:outline-hidden focus:ring-1 focus:ring-[#23533f]"
                     >
                       <option value="top">Top (Preserves heads & faces)</option>
                       <option value="center">Center</option>
@@ -537,7 +537,7 @@ export const EventModal: React.FC<EventModalProps> = ({
                 </div>
 
                 <div>
-                  <label className="block text-[11px] font-semibold text-[#665440] uppercase tracking-wider mb-1">
+                  <label className="block text-[11px] font-semibold text-[#45574a] uppercase tracking-wider mb-1">
                     Display Fit Mode
                   </label>
                   <div className="grid grid-cols-2 gap-2">
@@ -546,8 +546,8 @@ export const EventModal: React.FC<EventModalProps> = ({
                       onClick={() => setImageFit('cover')}
                       className={`py-1.5 px-3 rounded-lg text-xs font-medium border transition-colors cursor-pointer ${
                         imageFit === 'cover'
-                          ? 'bg-[#8e6c31] text-white border-[#8e6c31]'
-                          : 'bg-white text-[#4a3b2c] border-[#d6c7b5] hover:bg-[#ede5da]'
+                          ? 'bg-[#23533f] text-white border-[#23533f]'
+                          : 'bg-white text-[#2a3b2e] border-[#c2d0bf] hover:bg-[#edf1eb]'
                       }`}
                     >
                       Fill Card Frame (Cover)
@@ -557,8 +557,8 @@ export const EventModal: React.FC<EventModalProps> = ({
                       onClick={() => setImageFit('contain')}
                       className={`py-1.5 px-3 rounded-lg text-xs font-medium border transition-colors cursor-pointer ${
                         imageFit === 'contain'
-                          ? 'bg-[#8e6c31] text-white border-[#8e6c31]'
-                          : 'bg-white text-[#4a3b2c] border-[#d6c7b5] hover:bg-[#ede5da]'
+                          ? 'bg-[#23533f] text-white border-[#23533f]'
+                          : 'bg-white text-[#2a3b2e] border-[#c2d0bf] hover:bg-[#edf1eb]'
                       }`}
                     >
                       Show Entire Photo (Contain)
@@ -566,16 +566,16 @@ export const EventModal: React.FC<EventModalProps> = ({
                   </div>
                 </div>
 
-                <div className="mt-2 pt-2 border-t border-[#ede2d4]">
-                  <p className="text-[11px] text-[#85715d] mb-1.5 flex items-center justify-between">
+                <div className="mt-2 pt-2 border-t border-[#dce5dd]">
+                  <p className="text-[11px] text-[#5c6e61] mb-1.5 flex items-center justify-between">
                     <span>Live Invitation Card Preview</span>
-                    <span className="text-[10px] italic text-[#9b8570]">How guests will see it</span>
+                    <span className="text-[10px] italic text-[#66786b]">How guests will see it</span>
                   </p>
-                  <div className="relative w-full max-w-[260px] mx-auto rounded-xl overflow-hidden border border-[#d9ccba] bg-[#ede5da] shadow-inner">
+                  <div className="relative w-full max-w-[260px] mx-auto rounded-xl overflow-hidden border border-[#d5dfd3] bg-[#edf1eb] shadow-inner">
                     <div
                       className={`w-full overflow-hidden ${
                         imageFit === 'contain'
-                          ? 'h-48 flex items-center justify-center p-1 bg-[#2b221a]/5'
+                          ? 'h-48 flex items-center justify-center p-1 bg-[#162019]/5'
                           : imageAspect === 'portrait'
                           ? 'aspect-[4/5]'
                           : imageAspect === 'square'
@@ -608,7 +608,7 @@ export const EventModal: React.FC<EventModalProps> = ({
             )}
           </div>
 
-          <div className="pt-4 border-t border-[#ebdcc9] flex items-center justify-between gap-3">
+          <div className="pt-4 border-t border-[#dce5dd] flex items-center justify-between gap-3">
             {eventToEdit && onDelete ? (
               <button
                 type="button"
@@ -629,14 +629,14 @@ export const EventModal: React.FC<EventModalProps> = ({
               <button
                 type="button"
                 onClick={onClose}
-                className="py-2.5 px-4 rounded-xl bg-[#ede4d6] hover:bg-[#e2d5c2] text-[#52412e] text-xs font-semibold tracking-wide transition-colors cursor-pointer"
+                className="py-2.5 px-4 rounded-xl bg-[#e4ebe2] hover:bg-[#d6e1d4] text-[#2a3b2e] text-xs font-semibold tracking-wide transition-colors cursor-pointer"
               >
                 Cancel
               </button>
               <button
                 type="submit"
                 disabled={isSaving || isUploading}
-                className="py-2.5 px-6 rounded-xl bg-[#8e6c31] hover:bg-[#785924] text-white text-xs font-semibold tracking-wide shadow-md shadow-[#8e6c31]/20 transition-all cursor-pointer flex items-center gap-2 disabled:opacity-50"
+                className="py-2.5 px-6 rounded-xl bg-[#23533f] hover:bg-[#1a4030] text-white text-xs font-semibold tracking-wide shadow-md shadow-[#23533f]/20 transition-all cursor-pointer flex items-center gap-2 disabled:opacity-50"
               >
                 {isSaving ? (
                   <div className="w-4 h-4 rounded-full border-2 border-white/40 border-t-white animate-spin" />
