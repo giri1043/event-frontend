@@ -17,14 +17,14 @@ export function triggerConfetti() {
   const height = (canvas.height = window.innerHeight);
 
   const colors = [
-    '#d4af37',
-    '#e5c158',
-    '#b38b4d',
-    '#f5e6c8',
-    '#9b2c2c',
-    '#2c5282',
-    '#38a169',
-    '#e28743'
+    '#23533f',
+    '#3b7a5e',
+    '#52705a',
+    '#7a9c84',
+    '#a3bfa9',
+    '#d4c5a1',
+    '#e8e0cc',
+    '#1a4030'
   ];
 
   interface Particle {
